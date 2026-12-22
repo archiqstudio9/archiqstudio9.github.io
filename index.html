@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Archiq Studio</title>
+<title>Archiq Studio | مكتب هندسي للتصميم المعماري والداخلي</title>
 <meta name="claude:search" content="Portfolio website of Archiq Studio, an architecture and interior design office in Gaziantep. Visitors browse interior design renders in chapters by room, open them full screen, read the services and working steps, and start a WhatsApp conversation. Full-screen image opening, then deep green, sand, walnut, white and dusk blue bands, Arabic with an English switch.">
 <meta name="description" content="مكتب هندسة وتصميم في غازي عنتاب: تصميم داخلي، واجهات، لاندسكيب ومخططات تنفيذية للفلل والبيوت.">
 <meta name="theme-color" content="#1e1e1e">
@@ -39,7 +39,7 @@ a{color:inherit}img{display:block;max-width:100%}
 .tri div{overflow:hidden}
 .tri img{width:100%;height:100%;object-fit:cover;animation:settle 2.4s cubic-bezier(.2,.7,.2,1) both}
 @keyframes settle{from{transform:scale(1.09)}}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(#141210b3,#14121000 24%,#14121000 38%,#141210e0 86%)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(#141210b3,#14121000 22%,#14121000 30%,#141210bf 60%,#141210f0 88%)}
 .top,.say{position:absolute;z-index:1;inset-inline:var(--side)}
 .top{top:22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
 .top img{width:clamp(150px,14vw,200px);height:auto}
@@ -49,7 +49,9 @@ a{color:inherit}img{display:block;max-width:100%}
 .say{bottom:clamp(32px,6vh,64px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px 48px;align-items:end}
 .say p{grid-column:1;max-width:36em;color:#efeae4}
 .say h1{grid-column:1/-1}
-@media(max-width:760px){.tri{display:block}.tri div{height:100%}.tri div+div{display:none}.tri img{object-position:50% 50%}.top nav a{display:none}.say{display:block}.say p{margin:12px 0 24px;font-size:16px}.say .btn{width:100%}}
+.fields{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:14px;border-top:1px solid #ffffff66;font-weight:400;font-size:16px}
+.fields li{padding:16px 0 0}
+@media(max-width:760px){.tri{display:block}.tri div{height:100%}.tri div+div{display:none}.tri img{object-position:50% 50%}.top nav a{display:none}.say{display:block}.say p{margin:12px 0 24px;font-size:16px}.say .btn{width:100%}.fields{grid-template-columns:auto auto;gap:0 20px;margin-top:22px;font-size:15px}.fields li{padding-top:10px}}
 </style>
 <section class="hero">
   <div class="tri">
@@ -67,9 +69,10 @@ a{color:inherit}img{display:block;max-width:100%}
     </nav>
   </header>
   <div class="say">
-    <h1 data-en="Interior and architectural design for villas and homes">تصميم داخلي ومعماري للفلل والبيوت</h1>
-    <p data-en="An engineering and design office in Gaziantep, Türkiye, working with clients around the world.">مكتب هندسة وتصميم في غازي عنتاب، تركيا، يعمل مع عملاء حول العالم.</p>
-    <a class="btn wa" href="https://wa.me/905387736522" data-en="Start your project on WhatsApp">ابدأ مشروعك على واتساب</a>
+    <h1 data-en="Engineering office for architectural and interior design">مكتب هندسي للتصميم المعماري والداخلي</h1>
+    <p data-en="We design villas and residential buildings, from the first plan to the shop drawings, for clients around the world.">نصمّم الفلل والمباني السكنية من المخطط الأول حتى المخططات التنفيذية، لعملاء حول العالم.</p>
+    <a class="btn wa" href="https://wa.me/905387736522" data-en="Request a consultation">تواصل مع المكتب</a>
+    <ul class="fields"><li data-en="Interior design">التصميم الداخلي</li><li data-en="Facades">الواجهات</li><li data-en="Landscape">اللاندسكيب</li><li data-en="Drawings and execution">المخططات والتنفيذ</li></ul>
   </div>
 </section>
 
