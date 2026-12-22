@@ -9,12 +9,12 @@
 <meta name="theme-color" content="#1e1e1e">
 <meta property="og:title" content="Archiq Studio">
 <meta property="og:description" content="تصميم داخلي، واجهات ولاندسكيب للفلل والبيوت">
-<meta property="og:image" content="https://archiqstudio.net/img/share.jpg">
-<link rel="icon" href="img/icon.png">
-<link rel="preload" href="fonts/alexandria-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:image" content="https://archiqstudio.net/share.jpg">
+<link rel="icon" href="icon.png">
+<link rel="preload" href="alexandria-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:Alexandria;src:url(fonts/alexandria-arabic-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
-@font-face{font-family:Alexandria;src:url(fonts/alexandria-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201D,U+2190-2193}
+@font-face{font-family:Alexandria;src:url(alexandria-arabic-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:Alexandria;src:url(alexandria-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201D,U+2190-2193}
 :root{color-scheme:light;--ink:#1e1e1e;--gold:#b8864b;--gap:clamp(8px,1vw,14px);--side:max(6vw,20px)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
@@ -53,12 +53,12 @@ a{color:inherit}img{display:block;max-width:100%}
 </style>
 <section class="hero">
   <div class="tri">
-    <div><img src="img/salon-960.webp" srcset="img/salon-480.webp 480w,img/salon-960.webp 960w,img/salon-1440.webp 1440w" sizes="(max-width:760px) 120vw,46vw" fetchpriority="high" alt="صالة بارتفاع طابقين مع جدار خشبي وموقد وثريا زجاجية"></div>
-    <div><img loading="lazy" src="img/kitchen-960.webp" alt="مطبخ بجزيرة رخام أبيض"></div>
-    <div><img loading="lazy" src="img/bathroom-960.webp" alt="حمام رئيسي مع مغطس أمام النافذة"></div>
+    <div><img src="salon-960.webp" srcset="salon-480.webp 480w,salon-960.webp 960w,salon-1440.webp 1440w" sizes="(max-width:760px) 120vw,46vw" fetchpriority="high" alt="صالة بارتفاع طابقين مع جدار خشبي وموقد وثريا زجاجية"></div>
+    <div><img loading="lazy" src="kitchen-960.webp" alt="مطبخ بجزيرة رخام أبيض"></div>
+    <div><img loading="lazy" src="bathroom-960.webp" alt="حمام رئيسي مع مغطس أمام النافذة"></div>
   </div>
   <header class="top">
-    <img src="img/logo-white.webp" width="694" height="163" alt="Studio Archiq, Architecture & Design">
+    <img src="logo-white.webp" width="694" height="163" alt="Studio Archiq, Architecture & Design">
     <nav>
       <a href="#work" data-en="Work">الأعمال</a>
       <a href="#services" data-en="Services">الخدمات</a>
@@ -172,6 +172,7 @@ a{color:inherit}img{display:block;max-width:100%}
 footer{margin-top:clamp(64px,9vw,130px);padding-top:28px;border-top:1px solid #4a4744;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between;font-size:15px}
 footer img{width:180px;height:auto}
 footer div{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center}
+.pin{display:inline-flex;align-items:center;gap:8px}
 footer a{display:inline-block;padding:9px 0;text-underline-offset:6px;text-decoration-color:var(--gold)}
 #float{position:fixed;z-index:5;bottom:max(16px,env(safe-area-inset-bottom));inset-inline-start:16px;min-height:50px;padding:0 22px;background:#1e1e1e;color:#fff;border:1px solid #ffffff59;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
 #float.on{opacity:1;visibility:visible}
@@ -182,12 +183,11 @@ footer a{display:inline-block;padding:9px 0;text-underline-offset:6px;text-decor
   <p data-en="Send what you want designed and its area on WhatsApp, and we will reply with the next step and a quote.">أرسل ما تريد تصميمه ومساحته على واتساب، ونرد عليك بالخطوة التالية وعرض السعر.</p>
   <a class="btn wa" href="https://wa.me/905387736522" data-en="Message us on WhatsApp">راسلنا على واتساب</a>
   <footer>
-    <img src="img/logo-white.webp" width="694" height="163" loading="lazy" alt="Studio Archiq">
+    <img src="logo-white.webp" width="694" height="163" loading="lazy" alt="Studio Archiq">
     <div>
-      <span data-en="Eng. Farouk Ibrahim, Gaziantep, Türkiye">م. فاروق إبراهيم، غازي عنتاب، تركيا</span>
+      <span class="pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#c9975a" stroke-width="1.8" aria-hidden="true"><path d="M12 21.5c4.6-4.7 7-8.300 7-11.500a7 7 0 1 0-14 0c0 3.200 2.400 6.800 7 11.500z"/><circle cx="12" cy="10" r="2.600"/></svg><span data-en="Gaziantep, Türkiye">غازي عنتاب، تركيا</span></span>
       <a href="tel:+905387736522" dir="ltr">+90 538 773 65 22</a>
       <a href="https://www.instagram.com/archiq.studio/" dir="ltr">Instagram</a>
-      <a href="https://www.tiktok.com/@archiq.studio" dir="ltr">TikTok</a>
     </div>
   </footer>
 </section>
@@ -234,11 +234,11 @@ let en=false,at=0;
 const name=i=>works[i][en?2:1];
 document.querySelectorAll('[data-from]').forEach(g=>{
   const a=+g.dataset.from,b=+g.dataset.to;
-  g.innerHTML=works.slice(a,b).map(([f],k)=>`<button class="pic" type="button" data-i="${a+k}"><img loading="lazy" src="img/${f}-960.webp" srcset="img/${f}-480.webp 480w,img/${f}-960.webp 960w,img/${f}-1440.webp 1440w" sizes="(max-width:760px) 80vw,${a+k==0||a==16?44:a?30:22}vw" alt=""><span></span></button>`).join('');
+  g.innerHTML=works.slice(a,b).map(([f],k)=>`<button class="pic" type="button" data-i="${a+k}"><img loading="lazy" src="${f}-960.webp" srcset="${f}-480.webp 480w,${f}-960.webp 960w,${f}-1440.webp 1440w" sizes="(max-width:760px) 80vw,${a+k==0||a==16?44:a?30:22}vw" alt=""><span></span></button>`).join('');
 });
 const pics=[...document.querySelectorAll('.pic')],texts=[...document.querySelectorAll('[data-en]')];
 texts.forEach(e=>e.dataset.ar=e.textContent);
-function show(i){at=(i+works.length)%works.length;$('big').src=`img/${works[at][0]}-1440.webp`;$('big').alt=$('cap').textContent=name(at)}
+function show(i){at=(i+works.length)%works.length;$('big').src=`${works[at][0]}-1440.webp`;$('big').alt=$('cap').textContent=name(at)}
 function setLang(v){
   en=v;const r=document.documentElement;r.lang=en?'en':'ar';r.dir=en?'ltr':'rtl';
   texts.forEach(e=>e.textContent=en?e.dataset.en:e.dataset.ar);
