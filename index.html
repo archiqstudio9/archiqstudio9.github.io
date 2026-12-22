@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Archiq Studio</title>
+<meta name="claude:search" content="Portfolio website of Archiq Studio, an architecture and interior design office in Gaziantep. Visitors browse interior design renders in chapters by room, open them full screen, read the services and working steps, and start a WhatsApp conversation. Full-screen image opening, then deep green, sand, walnut, white and dusk blue bands, Arabic with an English switch.">
+<meta name="description" content="مكتب هندسة وتصميم في غازي عنتاب: تصميم داخلي، واجهات، لاندسكيب ومخططات تنفيذية للفلل والبيوت.">
+<meta name="theme-color" content="#1e1e1e">
+<meta property="og:title" content="Archiq Studio">
+<meta property="og:description" content="تصميم داخلي، واجهات ولاندسكيب للفلل والبيوت">
+<meta property="og:image" content="https://archiqstudio.net/img/share.jpg">
+<link rel="icon" href="img/icon.png">
+<link rel="preload" href="fonts/alexandria-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Alexandria;src:url(fonts/alexandria-arabic-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:Alexandria;src:url(fonts/alexandria-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201D,U+2190-2193}
+:root{color-scheme:light;--ink:#1e1e1e;--gold:#b8864b;--gap:clamp(8px,1vw,14px);--side:max(6vw,20px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:300 17px/1.85 Alexandria,Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
+h1{font-size:clamp(34px,4.6vw,64px);font-weight:400;line-height:1.35;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,54px);font-weight:300;line-height:1.35;text-wrap:balance}
+h3{font-size:clamp(20px,1.7vw,24px);font-weight:500;line-height:1.5}
+a{color:inherit}img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:8px 34px;background:#fff;color:var(--ink);text-decoration:none;font-weight:500;font-size:16px;transition:background .25s}
+.btn:hover{background:#ecd3b0}
+.band{padding:clamp(72px,10vw,150px) var(--side)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;height:100vh;height:100svh;min-height:600px;max-height:1100px;color:#fff;background:#1e1e1e;overflow:hidden}
+.tri{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+.tri div{overflow:hidden}
+.tri img{width:100%;height:100%;object-fit:cover;animation:settle 2.4s cubic-bezier(.2,.7,.2,1) both}
+@keyframes settle{from{transform:scale(1.09)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(#141210b3,#14121000 24%,#14121000 38%,#141210e0 86%)}
+.top,.say{position:absolute;z-index:1;inset-inline:var(--side)}
+.top{top:22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.top img{width:clamp(150px,14vw,200px);height:auto}
+.top nav{display:flex;align-items:center;gap:clamp(14px,2.4vw,36px);font-weight:400;font-size:16px}
+.top a{text-decoration:none;padding:10px 0;border-bottom:1px solid transparent}.top a:hover{border-color:#fff}
+#lang{font:500 15px Alexandria,Arial,sans-serif;min-height:44px;padding:0 16px;background:#1e1e1e66;border:1px solid #ffffff80;color:#fff;cursor:pointer}
+.say{bottom:clamp(32px,6vh,64px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px 48px;align-items:end}
+.say p{grid-column:1;max-width:36em;color:#efeae4}
+.say h1{grid-column:1/-1}
+@media(max-width:760px){.tri{display:block}.tri div{height:100%}.tri div+div{display:none}.tri img{object-position:50% 50%}.top nav a{display:none}.say{display:block}.say p{margin:12px 0 24px;font-size:16px}.say .btn{width:100%}}
+</style>
+<section class="hero">
+  <div class="tri">
+    <div><img src="img/salon-960.webp" srcset="img/salon-480.webp 480w,img/salon-960.webp 960w,img/salon-1440.webp 1440w" sizes="(max-width:760px) 120vw,46vw" fetchpriority="high" alt="صالة بارتفاع طابقين مع جدار خشبي وموقد وثريا زجاجية"></div>
+    <div><img loading="lazy" src="img/kitchen-960.webp" alt="مطبخ بجزيرة رخام أبيض"></div>
+    <div><img loading="lazy" src="img/bathroom-960.webp" alt="حمام رئيسي مع مغطس أمام النافذة"></div>
+  </div>
+  <header class="top">
+    <img src="img/logo-white.webp" width="694" height="163" alt="Studio Archiq, Architecture & Design">
+    <nav>
+      <a href="#work" data-en="Work">الأعمال</a>
+      <a href="#services" data-en="Services">الخدمات</a>
+      <a href="#contact" data-en="Contact">تواصل</a>
+      <button id="lang" type="button" lang="en">English</button>
+    </nav>
+  </header>
+  <div class="say">
+    <h1 data-en="Interior and architectural design for villas and homes">تصميم داخلي ومعماري للفلل والبيوت</h1>
+    <p data-en="An engineering and design office in Gaziantep, Türkiye, working with clients around the world.">مكتب هندسة وتصميم في غازي عنتاب، تركيا، يعمل مع عملاء حول العالم.</p>
+    <a class="btn wa" href="https://wa.me/905387736522" data-en="Start your project on WhatsApp">ابدأ مشروعك على واتساب</a>
+  </div>
+</section>
+
+<style>
+.room{color:var(--c);background:var(--b)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 48px;align-items:end;margin-bottom:clamp(32px,4.5vw,64px)}
+.head p{max-width:32em;opacity:.86}
+.pics{display:grid;gap:var(--gap);grid-template-columns:repeat(3,minmax(0,1fr))}
+.pic{position:relative;display:block;width:100%;padding:0;border:0;background:#0002;color:#fff;font:400 16px/1.6 Alexandria,sans-serif;text-align:start;cursor:zoom-in;overflow:hidden;aspect-ratio:4/5}
+.pic img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.pic:hover img{transform:scale(1.045)}
+.pic span{position:absolute;inset:auto 0 0;padding:56px 18px 14px;background:linear-gradient(#14121000,#141210c4)}
+.five{grid-template-columns:repeat(4,minmax(0,1fr))}
+.five .pic:first-child{grid-area:span 2/span 2;aspect-ratio:auto}
+.step .pic:nth-child(2){margin-top:clamp(32px,6vw,96px);margin-bottom:calc(-1*clamp(32px,6vw,96px))}
+.step{padding-bottom:clamp(32px,6vw,96px)}
+.side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:32px 5vw;align-items:end}
+.side .head{display:block;margin:0}.side .head p{margin-top:14px}
+.side .pics{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:760px){
+.head,.side{display:block}.head p{margin-top:10px}.side .head{margin-bottom:32px}
+.pics,.side .pics{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*var(--side));padding:0 var(--side);scroll-padding-inline:var(--side);scrollbar-width:none}
+.pics::-webkit-scrollbar{display:none}
+.pic,.five .pic:first-child{flex:0 0 80%;aspect-ratio:4/5;scroll-snap-align:start}
+.step .pic:nth-child(2){margin-block:0}}
+</style>
+<main id="work">
+  <section class="band room" style="--b:#26352d;--c:#f3f0ea">
+    <header class="head"><h2 data-en="Living rooms and majlis">الصالات والمجالس</h2><p data-en="Double-height ceilings, timber and marble. Every image is a design by the studio, tap one to see it whole.">ارتفاعات عالية وخشب ورخام. كل الصور من تصميم المكتب، اضغط على أي صورة لتراها كاملة.</p></header>
+    <div class="pics five" data-from="0" data-to="5"></div>
+  </section>
+  <section class="band room" style="--b:#ebe4da;--c:#1e1e1e">
+    <header class="head"><h2 data-en="Dining and kitchen">الطعام والمطبخ</h2><p data-en="Light marble, warm timber, and a light fitting that holds the table together.">رخام فاتح وخشب دافئ، وإضاءة تجمع المكان حول الطاولة.</p></header>
+    <div class="pics step" data-from="5" data-to="8"></div>
+  </section>
+  <section class="band room" style="--b:#4b3227;--c:#f6eee6">
+    <header class="head"><h2 data-en="Bedrooms and dressing">النوم والملابس</h2><p data-en="Classic or modern, with the same care for the details.">كلاسيك أو مودرن، بنفس العناية بالتفاصيل.</p></header>
+    <div class="pics" data-from="8" data-to="11"></div>
+  </section>
+  <section class="band room" style="--b:#fff;--c:#1e1e1e">
+    <div class="side">
+      <header class="head"><h2 data-en="Bathrooms">الحمامات</h2><p data-en="Veined marble from the wall to the basin, and soft light around the mirrors.">رخام معرّق من الجدار حتى المغسلة، وإضاءة ناعمة حول المرايا.</p></header>
+      <div class="pics" data-from="11" data-to="13"></div>
+    </div>
+  </section>
+  <section class="band room" style="--b:#2a4058;--c:#f1f4f7">
+    <header class="head"><h2 data-en="Facades">الواجهات</h2><p data-en="Tahir Eren residential complex: carved stone, fluted panels, and light lines that draw the building at dusk.">مجمّع Tahir Eren السكني: حجر منقوش وألواح مضلّعة، وخطوط إضاءة ترسم المبنى عند الغروب.</p></header>
+    <div class="pics step" data-from="13" data-to="16"></div>
+  </section>
+</main>
+
+<style>
+#services{background:#ebe4da;display:grid;grid-template-columns:minmax(0,42vw) minmax(0,1fr)}
+#services .pic{height:100%;min-height:100%;aspect-ratio:auto}
+#services .pic span{padding-inline-start:28px}
+.text{padding:clamp(64px,8vw,120px) var(--side) clamp(64px,8vw,120px)}
+.text h2{margin-bottom:28px}
+.text li{padding:22px 0;border-top:1px solid #1e1e1e40}
+.text li p,.firm p{color:#4b4540}
+.firm{margin-top:20px;padding:28px;background:var(--ink);color:#fff}
+.firm p{color:#d5cfc8;margin:4px 0 20px}
+@media(max-width:900px){#services{display:block}#services .pic{height:auto;min-height:0;aspect-ratio:4/5}.firm .btn{width:100%}}
+</style>
+<section id="services">
+  <div data-from="16" data-to="17"></div>
+  <div class="text">
+    <h2 data-en="Services">الخدمات</h2>
+    <ul>
+      <li><h3 data-en="Interior design">التصميم الداخلي</h3><p data-en="Living rooms, kitchens, bedrooms and bathrooms, designed as one home.">صالات ومطابخ وغرف نوم وحمامات، مصممة كبيت واحد متكامل.</p></li>
+      <li><h3 data-en="Facades">الواجهات</h3><p data-en="Exterior design for villas and residential buildings, with materials and lighting.">تصميم خارجي للفلل والمباني السكنية مع المواد والإضاءة.</p></li>
+      <li><h3 data-en="Landscape">اللاندسكيب</h3><p data-en="Gardens and outdoor seating that belong to the house.">حدائق وجلسات خارجية منسجمة مع البيت.</p></li>
+      <li><h3 data-en="Shop drawings and execution">المخططات والتنفيذ</h3><p data-en="Joinery, gypsum and electrical drawings, and execution for direct clients.">مخططات النجارة والجبس والكهرباء، والتنفيذ للعملاء مباشرة.</p></li>
+    </ul>
+    <div class="firm"><h3 data-en="For companies and design offices">للشركات والمكاتب الهندسية</h3><p data-en="Design and shop drawings for your projects, at special rates for companies.">تصميم ومخططات تنفيذية لمشاريعكم، بأسعار خاصة للشركات.</p><a class="btn wa" href="https://wa.me/905387736522" data-firm="1" data-en="Ask for the company rate">اطلب عرض الشركات</a></div>
+  </div>
+</section>
+
+<style>
+#how h2{margin-bottom:clamp(40px,5vw,72px)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.steps li{position:relative;padding:32px 0 0;padding-inline-end:32px;border-top:1px solid var(--gold)}
+.steps li::before{content:"";position:absolute;top:-8px;inset-inline-start:0;width:15px;height:15px;background:var(--gold);transform:rotate(45deg) scale(.8)}
+.steps p{color:#5b5753;margin-top:6px;font-size:16px}
+@media(max-width:800px){.steps{grid-template-columns:minmax(0,1fr)}.steps li{border-top:0;border-inline-start:1px solid var(--gold);padding:0 0 32px;padding-inline-start:28px;margin-inline-start:7px}.steps li:last-child{padding-bottom:0}.steps li::before{top:9px;inset-inline-start:-8px}}
+</style>
+<section id="how" class="band">
+  <h2 data-en="How we work">كيف نعمل</h2>
+  <ol class="steps">
+    <li><h3 data-en="You send the details">ترسل لنا التفاصيل</h3><p data-en="Dimensions or plans, photos, and what you need.">القياسات أو المخططات، الصور، وما تحتاجه في التصميم.</p></li>
+    <li><h3 data-en="Furniture plan">مخطط الفرش</h3><p data-en="The layout with its dimensions, agreed before any 3D.">توزيع الأثاث مع القياسات، ونتفق عليه قبل التصميم ثلاثي الأبعاد.</p></li>
+    <li><h3 data-en="3D design">التصميم ثلاثي الأبعاد</h3><p data-en="Realistic images of the space, with revisions.">صور واقعية للمكان، مع التعديلات.</p></li>
+    <li><h3 data-en="Shop drawings">المخططات التنفيذية</h3><p data-en="Drawings the workshop can build from, when you ask for them.">مخططات جاهزة للورشة، عند طلبها.</p></li>
+  </ol>
+</section>
+
+<style>
+#contact{background:#1e1e1e;color:#fff;padding-bottom:32px}
+#contact h2{font-size:clamp(38px,6.4vw,92px)}
+#contact>p{color:#cfc9c2;margin:16px 0 36px;max-width:36em}
+footer{margin-top:clamp(64px,9vw,130px);padding-top:28px;border-top:1px solid #4a4744;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between;font-size:15px}
+footer img{width:180px;height:auto}
+footer div{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center}
+footer a{display:inline-block;padding:9px 0;text-underline-offset:6px;text-decoration-color:var(--gold)}
+#float{position:fixed;z-index:5;bottom:max(16px,env(safe-area-inset-bottom));inset-inline-start:16px;min-height:50px;padding:0 22px;background:#1e1e1e;color:#fff;border:1px solid #ffffff59;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+#float.on{opacity:1;visibility:visible}
+@media(max-width:760px){#contact>.btn{width:100%}}
+</style>
+<section id="contact" class="band">
+  <h2 data-en="Tell us about your project">احكِ لنا عن مشروعك</h2>
+  <p data-en="Send what you want designed and its area on WhatsApp, and we will reply with the next step and a quote.">أرسل ما تريد تصميمه ومساحته على واتساب، ونرد عليك بالخطوة التالية وعرض السعر.</p>
+  <a class="btn wa" href="https://wa.me/905387736522" data-en="Message us on WhatsApp">راسلنا على واتساب</a>
+  <footer>
+    <img src="img/logo-white.webp" width="694" height="163" loading="lazy" alt="Studio Archiq">
+    <div>
+      <span data-en="Eng. Farouk Ibrahim, Gaziantep, Türkiye">م. فاروق إبراهيم، غازي عنتاب، تركيا</span>
+      <a href="tel:+905387736522" dir="ltr">+90 538 773 65 22</a>
+      <a href="https://www.instagram.com/archiq.studio/" dir="ltr">Instagram</a>
+      <a href="https://www.tiktok.com/@archiq.studio" dir="ltr">TikTok</a>
+    </div>
+  </footer>
+</section>
+<a id="float" class="btn wa" href="https://wa.me/905387736522" data-en="WhatsApp">واتساب</a>
+
+<style>
+dialog{width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#141210;color:#fff}
+dialog[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
+dialog img{width:100%;height:100%;object-fit:contain}
+.bar{display:flex;align-items:center;gap:8px;padding:10px 16px max(10px,env(safe-area-inset-bottom))}
+.bar span{flex:1;font-size:15px;line-height:1.5}
+.bar button{min-width:48px;min-height:48px;padding:0 14px;border:1px solid #5a5550;background:none;color:#fff;font:400 15px Alexandria,sans-serif;cursor:pointer}
+.bar button:hover{background:#3a3632}
+</style>
+<dialog id="box" aria-label="عرض الصورة">
+  <img id="big" alt="">
+  <div class="bar"><span id="cap"></span><button id="prev" type="button" data-en="Previous">السابق</button><button id="next" type="button" data-en="Next">التالي</button><button id="shut" type="button" data-en="Close">إغلاق</button></div>
+</dialog>
+
+<script>
+{
+// لإضافة عمل: ضع الصورة في img بثلاثة قياسات (480 و960 و1440)، أضف سطراً هنا، وعدّل data-from و data-to في القسم
+const works=[
+ ['green-wall','صالة عائلية','Family salon'],
+ ['living','صالة المعيشة','Living room'],
+ ['diwaniya','ديوانية','Diwaniya'],
+ ['living-tv','المعيشة، جدار التلفزيون','Living room, TV wall'],
+ ['diwaniya-top','ديوانية، منظر علوي','Diwaniya, from above'],
+ ['dining','غرفة الطعام','Dining room'],
+ ['kitchen','المطبخ','Kitchen'],
+ ['dining-round','غرفة الطعام','Dining room'],
+ ['bedroom-classic','غرفة نوم رئيسية، كلاسيك','Master bedroom, classic'],
+ ['bedroom-modern','غرفة نوم رئيسية، مودرن','Master bedroom, modern'],
+ ['wardrobe','غرفة الملابس','Dressing room'],
+ ['bathroom','حمام رئيسي','Master bathroom'],
+ ['vanity','حمام رئيسي، المغاسل','Master bathroom, vanity'],
+ ['facade-corner','مجمّع سكني، الزاوية','Residential complex, corner view'],
+ ['facade-detail','تفاصيل الحجر والشرفات','Stonework and balconies'],
+ ['facade-front','مجمّع سكني، الواجهة الأمامية','Residential complex, front'],
+ ['stairs','الدرج والمصعد','Staircase and lift']
+];
+const $=i=>document.getElementById(i),box=$('box');
+let en=false,at=0;
+const name=i=>works[i][en?2:1];
+document.querySelectorAll('[data-from]').forEach(g=>{
+  const a=+g.dataset.from,b=+g.dataset.to;
+  g.innerHTML=works.slice(a,b).map(([f],k)=>`<button class="pic" type="button" data-i="${a+k}"><img loading="lazy" src="img/${f}-960.webp" srcset="img/${f}-480.webp 480w,img/${f}-960.webp 960w,img/${f}-1440.webp 1440w" sizes="(max-width:760px) 80vw,${a+k==0||a==16?44:a?30:22}vw" alt=""><span></span></button>`).join('');
+});
+const pics=[...document.querySelectorAll('.pic')],texts=[...document.querySelectorAll('[data-en]')];
+texts.forEach(e=>e.dataset.ar=e.textContent);
+function show(i){at=(i+works.length)%works.length;$('big').src=`img/${works[at][0]}-1440.webp`;$('big').alt=$('cap').textContent=name(at)}
+function setLang(v){
+  en=v;const r=document.documentElement;r.lang=en?'en':'ar';r.dir=en?'ltr':'rtl';
+  texts.forEach(e=>e.textContent=en?e.dataset.en:e.dataset.ar);
+  $('lang').textContent=en?'العربية':'English';$('lang').lang=en?'ar':'en';
+  pics.forEach(b=>b.lastChild.textContent=b.firstChild.alt=name(+b.dataset.i));
+  document.querySelectorAll('.wa').forEach(a=>{
+    const m=a.dataset.firm?(en?'Hello, we are a company and would like your rate for design and shop drawings.':'مرحباً، نحن شركة ونريد عرضكم للتصميم والمخططات التنفيذية.')
+      :(en?'Hello, I would like a design.\nWhat I want designed: \nArea: ':'مرحباً، أريد تصميماً.\nالمطلوب تصميمه: \nالمساحة: ');
+    a.href='https://wa.me/905387736522?text='+encodeURIComponent(m)});
+  try{localStorage.setItem('lang',en?'en':'ar')}catch(e){}
+}
+$('lang').onclick=()=>setLang(!en);
+pics.forEach(b=>b.onclick=()=>{show(+b.dataset.i);box.showModal()});
+$('prev').onclick=()=>show(at-1);$('next').onclick=()=>show(at+1);$('shut').onclick=()=>box.close();
+box.onkeydown=e=>{const d=e.key==='ArrowLeft'?1:e.key==='ArrowRight'?-1:0;if(d)show(at+(en?-d:d))};
+let x=0;$('big').ontouchstart=e=>x=e.touches[0].clientX;
+$('big').ontouchend=e=>{const d=e.changedTouches[0].clientX-x;if(Math.abs(d)>50)show(at+((d>0)!==en?1:-1))};
+const seen=new Set(),io=new IntersectionObserver(l=>{l.forEach(e=>seen[e.isIntersecting?'add':'delete'](e.target));$('float').classList.toggle('on',!seen.size)});
+io.observe(document.querySelector('.hero'));io.observe($('contact'));
+let saved='ar';try{saved=localStorage.getItem('lang')||'ar'}catch(e){}
+setLang(saved==='en');
+}
+</script>
+</body>
+</html>
