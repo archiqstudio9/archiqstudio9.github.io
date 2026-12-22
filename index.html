@@ -179,6 +179,8 @@ footer div{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center}
 footer a{display:inline-block;padding:9px 0;text-underline-offset:6px;text-decoration-color:var(--gold)}
 #float{position:fixed;z-index:5;bottom:max(16px,env(safe-area-inset-bottom));inset-inline-start:16px;min-height:50px;padding:0 22px;background:#1e1e1e;color:#fff;border:1px solid #ffffff59;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
 #float.on{opacity:1;visibility:visible}
+#up{position:fixed;z-index:5;bottom:max(16px,env(safe-area-inset-bottom));inset-inline-end:16px;width:50px;height:50px;padding:0;display:grid;place-items:center;background:#1e1e1e;color:#fff;border:1px solid #ffffff59;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,background .25s}
+#up.on{opacity:1;visibility:visible}#up:hover{background:#8a5f2c}
 @media(max-width:760px){#contact>.btn{width:100%}}
 </style>
 <section id="contact" class="band">
@@ -195,6 +197,7 @@ footer a{display:inline-block;padding:9px 0;text-underline-offset:6px;text-decor
   </footer>
 </section>
 <a id="float" class="btn wa" href="https://wa.me/905387736522" data-en="WhatsApp">واتساب</a>
+<button id="up" type="button" aria-label="العودة إلى الأعلى"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg></button>
 
 <style>
 dialog{width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#141210;color:#fff}
@@ -245,7 +248,7 @@ function show(i){at=(i+works.length)%works.length;$('big').src=`${works[at][0]}-
 function setLang(v){
   en=v;const r=document.documentElement;r.lang=en?'en':'ar';r.dir=en?'ltr':'rtl';
   texts.forEach(e=>e.textContent=en?e.dataset.en:e.dataset.ar);
-  $('lang').textContent=en?'العربية':'English';$('lang').lang=en?'ar':'en';
+  $('lang').textContent=en?'العربية':'English';$('lang').lang=en?'ar':'en';$('up').ariaLabel=en?'Back to top':'العودة إلى الأعلى';
   pics.forEach(b=>b.lastChild.textContent=b.firstChild.alt=name(+b.dataset.i));
   document.querySelectorAll('.wa').forEach(a=>{
     const m=a.dataset.firm?(en?'Hello, we are a company and would like your rate for design and shop drawings.':'مرحباً، نحن شركة ونريد عرضكم للتصميم والمخططات التنفيذية.')
@@ -259,8 +262,9 @@ $('prev').onclick=()=>show(at-1);$('next').onclick=()=>show(at+1);$('shut').oncl
 box.onkeydown=e=>{const d=e.key==='ArrowLeft'?1:e.key==='ArrowRight'?-1:0;if(d)show(at+(en?-d:d))};
 let x=0;$('big').ontouchstart=e=>x=e.touches[0].clientX;
 $('big').ontouchend=e=>{const d=e.changedTouches[0].clientX-x;if(Math.abs(d)>50)show(at+((d>0)!==en?1:-1))};
-const seen=new Set(),io=new IntersectionObserver(l=>{l.forEach(e=>seen[e.isIntersecting?'add':'delete'](e.target));$('float').classList.toggle('on',!seen.size)});
+const seen=new Set(),io=new IntersectionObserver(l=>{l.forEach(e=>seen[e.isIntersecting?'add':'delete'](e.target));$('float').classList.toggle('on',!seen.size);$('up').classList.toggle('on',!seen.has(document.querySelector('.hero')))});
 io.observe(document.querySelector('.hero'));io.observe($('contact'));
+$('up').onclick=()=>scrollTo({top:0});
 let saved='ar';try{saved=localStorage.getItem('lang')||'ar'}catch(e){}
 setLang(saved==='en');
 }
