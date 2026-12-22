@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://archiqstudio.net/sitemap.xml

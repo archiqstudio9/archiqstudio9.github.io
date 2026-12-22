@@ -4,12 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Archiq Studio | مكتب هندسي للتصميم المعماري والداخلي</title>
-<meta name="claude:search" content="Portfolio website of Archiq Studio, an architecture and interior design office in Gaziantep. Visitors browse interior design renders in chapters by room, open them full screen, read the services and working steps, and start a WhatsApp conversation. Full-screen image opening, then deep green, sand, walnut, white and dusk blue bands, Arabic with an English switch.">
 <meta name="description" content="مكتب هندسة وتصميم في غازي عنتاب: تصميم داخلي، واجهات، لاندسكيب ومخططات تنفيذية للفلل والبيوت.">
+<link rel="canonical" href="https://archiqstudio.net/">
+<link rel="alternate" hreflang="ar" href="https://archiqstudio.net/">
+<link rel="alternate" hreflang="en" href="https://archiqstudio.net/en/">
+<link rel="alternate" hreflang="x-default" href="https://archiqstudio.net/en/">
 <meta name="theme-color" content="#1e1e1e">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://archiqstudio.net/">
 <meta property="og:title" content="Archiq Studio">
 <meta property="og:description" content="تصميم داخلي، واجهات ولاندسكيب للفلل والبيوت">
 <meta property="og:image" content="https://archiqstudio.net/share.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Archiq Studio","url":"https://archiqstudio.net/","image":"https://archiqstudio.net/share.jpg","logo":"https://archiqstudio.net/icon.png","telephone":"+905387736522","address":{"@type":"PostalAddress","addressLocality":"Gaziantep","addressCountry":"TR"},"areaServed":"Worldwide","sameAs":["https://www.instagram.com/archiq.studio/"]}</script>
 <link rel="icon" href="icon.png">
 <link rel="preload" href="alexandria-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -45,7 +51,7 @@ a{color:inherit}img{display:block;max-width:100%}
 .top img{width:clamp(150px,14vw,200px);height:auto}
 .top nav{display:flex;align-items:center;gap:clamp(14px,2.4vw,36px);font-weight:400;font-size:16px}
 .top a{text-decoration:none;padding:10px 0;border-bottom:1px solid transparent}.top a:hover{border-color:#fff}
-#lang{font:500 15px Alexandria,Arial,sans-serif;min-height:44px;padding:0 16px;background:#1e1e1e66;border:1px solid #ffffff80;color:#fff;cursor:pointer}
+.top nav #lang{display:inline-flex;align-items:center;font:500 15px Alexandria,Arial,sans-serif;min-height:44px;padding:0 16px;background:#1e1e1e66;border:1px solid #ffffff80;color:#fff;cursor:pointer}
 .say{bottom:clamp(32px,6vh,64px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px 48px;align-items:end}
 .say p{grid-column:1;max-width:36em;color:#efeae4}
 .say h1{grid-column:1/-1}
@@ -62,17 +68,17 @@ a{color:inherit}img{display:block;max-width:100%}
   <header class="top">
     <img src="logo-white.webp" width="694" height="163" alt="Studio Archiq, Architecture & Design">
     <nav>
-      <a href="#work" data-en="Work">الأعمال</a>
-      <a href="#services" data-en="Services">الخدمات</a>
-      <a href="#contact" data-en="Contact">تواصل</a>
-      <button id="lang" type="button" lang="en">English</button>
+      <a href="#work">الأعمال</a>
+      <a href="#services">الخدمات</a>
+      <a href="#contact">تواصل</a>
+      <a id="lang" href="en/" lang="en" hreflang="en">English</a>
     </nav>
   </header>
   <div class="say">
-    <h1 data-en="Engineering office for architectural and interior design">مكتب هندسي للتصميم المعماري والداخلي</h1>
-    <p data-en="We design villas and residential buildings, from the first plan to the shop drawings, for clients around the world.">نصمّم الفلل والمباني السكنية من المخطط الأول حتى المخططات التنفيذية، لعملاء حول العالم.</p>
-    <a class="btn wa" href="https://wa.me/905387736522" data-en="Request a consultation">تواصل مع المكتب</a>
-    <ul class="fields"><li data-en="Interior design">التصميم الداخلي</li><li data-en="Facades">الواجهات</li><li data-en="Landscape">اللاندسكيب</li><li data-en="Drawings and execution">المخططات والتنفيذ</li></ul>
+    <h1>مكتب هندسي للتصميم المعماري والداخلي</h1>
+    <p>نصمّم الفلل والمباني السكنية من المخطط الأول حتى المخططات التنفيذية، لعملاء حول العالم.</p>
+    <a class="btn wa" href="https://wa.me/905387736522">تواصل مع المكتب</a>
+    <ul class="fields"><li>التصميم الداخلي</li><li>الواجهات</li><li>اللاندسكيب</li><li>المخططات والتنفيذ</li></ul>
   </div>
 </section>
 
@@ -102,35 +108,35 @@ a{color:inherit}img{display:block;max-width:100%}
 </style>
 <main id="work">
   <section class="band room" style="--b:#26352d;--c:#f3f0ea">
-    <header class="head"><h2 data-en="Living rooms and majlis">الصالات والمجالس</h2><p data-en="High ceilings, timber and marble. Every image is a design by the studio, tap one to see it whole.">ارتفاعات عالية وخشب ورخام. كل الصور من تصميم المكتب، اضغط على أي صورة لتراها كاملة.</p></header>
+    <header class="head"><h2>الصالات والمجالس</h2><p>ارتفاعات عالية وخشب ورخام. كل الصور من تصميم المكتب، اضغط على أي صورة لتراها كاملة.</p></header>
     <div class="pics" data-from="0" data-to="6"></div>
   </section>
   <section class="band room" style="--b:#ebe4da;--c:#1e1e1e">
-    <header class="head"><h2 data-en="Dining room">غرفة الطعام</h2><p data-en="Classic panelling, walnut chairs, and a round lit artwork as the centre of the room.">بانوهات كلاسيك وكراسي من خشب الجوز، ولوحة دائرية مضيئة هي مركز الغرفة.</p></header>
+    <header class="head"><h2>غرفة الطعام</h2><p>بانوهات كلاسيك وكراسي من خشب الجوز، ولوحة دائرية مضيئة هي مركز الغرفة.</p></header>
     <div class="pics four" data-from="6" data-to="10"></div>
   </section>
   <section class="band room" style="--b:#4e1f1e;--c:#f8efe9">
-    <header class="head"><h2 data-en="Open salon and dining">صالون وطعام</h2><p data-en="One open space: salon, dining and hallway joined by the same timber, and burgundy as the accent.">مساحة مفتوحة واحدة: الصالون والطعام والممر بنفس الخشب، والخمري لون التمييز.</p></header>
+    <header class="head"><h2>صالون وطعام</h2><p>مساحة مفتوحة واحدة: الصالون والطعام والممر بنفس الخشب، والخمري لون التمييز.</p></header>
     <div class="pics five" data-from="10" data-to="15"></div>
   </section>
   <section class="band room" style="--b:#d3c8bb;--c:#1e1e1e">
-    <header class="head"><h2 data-en="Staircase and lift">الدرج والمصعد</h2><p data-en="A folded bronze staircase with lit marble steps, and a lift framed in timber and metal.">درج برونزي بدرجات رخام مضيئة، ومصعد بإطار من الخشب والمعدن.</p></header>
+    <header class="head"><h2>الدرج والمصعد</h2><p>درج برونزي بدرجات رخام مضيئة، ومصعد بإطار من الخشب والمعدن.</p></header>
     <div class="pics step" data-from="15" data-to="18"></div>
   </section>
   <section class="band room" style="--b:#4b3227;--c:#f6eee6">
-    <header class="head"><h2 data-en="Bedrooms and dressing">النوم والملابس</h2><p data-en="Classic or modern, with the same care for the details.">كلاسيك أو مودرن، بنفس العناية بالتفاصيل.</p></header>
+    <header class="head"><h2>النوم والملابس</h2><p>كلاسيك أو مودرن، بنفس العناية بالتفاصيل.</p></header>
     <div class="pics" data-from="18" data-to="21"></div>
   </section>
   <section class="band room" style="--b:#fff;--c:#1e1e1e">
-    <header class="head"><h2 data-en="Bathrooms">الحمامات</h2><p data-en="Veined marble, backlit stone, and soft light around the mirrors.">رخام معرّق وحجر مضاء من الخلف، وإضاءة ناعمة حول المرايا.</p></header>
+    <header class="head"><h2>الحمامات</h2><p>رخام معرّق وحجر مضاء من الخلف، وإضاءة ناعمة حول المرايا.</p></header>
     <div class="pics four" data-from="21" data-to="25"></div>
   </section>
   <section class="band room" style="--b:#2a4058;--c:#f1f4f7">
-    <header class="head"><h2 data-en="Facades">الواجهات</h2><p data-en="Taj Istanbul in white with fluted columns, and Tahir Eren in carved stone, both drawn by light at dusk.">مبنى Taj Istanbul بالأبيض والأعمدة المضلّعة، ومجمّع Tahir Eren بالحجر المنقوش، وإضاءة ترسم المبنى عند الغروب.</p></header>
+    <header class="head"><h2>الواجهات</h2><p>مبنى Taj Istanbul بالأبيض والأعمدة المضلّعة، ومجمّع Tahir Eren بالحجر المنقوش، وإضاءة ترسم المبنى عند الغروب.</p></header>
     <div class="pics four" data-from="25" data-to="29"></div>
   </section>
   <section class="band room" style="--b:#fff;--c:#1e1e1e">
-    <header class="head"><h2 data-en="Offices">المكاتب</h2><p data-en="Reception and workspace under a planted light, with timber, dark metal and curved walls.">استقبال ومساحة عمل تحت إضاءة مزروعة بالنباتات، مع خشب ومعدن داكن وجدران منحنية.</p></header>
+    <header class="head"><h2>المكاتب</h2><p>استقبال ومساحة عمل تحت إضاءة مزروعة بالنباتات، مع خشب ومعدن داكن وجدران منحنية.</p></header>
     <div class="pics" data-from="29" data-to="35"></div>
   </section>
 </main>
@@ -150,14 +156,14 @@ a{color:inherit}img{display:block;max-width:100%}
 <section id="services">
   <div data-from="35" data-to="36"></div>
   <div class="text">
-    <h2 data-en="Services">الخدمات</h2>
+    <h2>الخدمات</h2>
     <ul>
-      <li><h3 data-en="Interior design">التصميم الداخلي</h3><p data-en="Homes and offices: living rooms, bedrooms, bathrooms and workspaces.">بيوت ومكاتب: صالات وغرف نوم وحمامات ومساحات عمل.</p></li>
-      <li><h3 data-en="Facades">الواجهات</h3><p data-en="Exterior design for villas and residential buildings, with materials and lighting.">تصميم خارجي للفلل والمباني السكنية مع المواد والإضاءة.</p></li>
-      <li><h3 data-en="Landscape">اللاندسكيب</h3><p data-en="Gardens and outdoor seating that belong to the house.">حدائق وجلسات خارجية منسجمة مع البيت.</p></li>
-      <li><h3 data-en="Shop drawings and execution">المخططات والتنفيذ</h3><p data-en="Joinery, gypsum and electrical drawings, and execution for direct clients.">مخططات النجارة والجبس والكهرباء، والتنفيذ للعملاء مباشرة.</p></li>
+      <li><h3>التصميم الداخلي</h3><p>بيوت ومكاتب: صالات وغرف نوم وحمامات ومساحات عمل.</p></li>
+      <li><h3>الواجهات</h3><p>تصميم خارجي للفلل والمباني السكنية مع المواد والإضاءة.</p></li>
+      <li><h3>اللاندسكيب</h3><p>حدائق وجلسات خارجية منسجمة مع البيت.</p></li>
+      <li><h3>المخططات والتنفيذ</h3><p>مخططات النجارة والجبس والكهرباء، والتنفيذ للعملاء مباشرة.</p></li>
     </ul>
-    <div class="firm"><h3 data-en="For companies and design offices">للشركات والمكاتب الهندسية</h3><p data-en="Design and shop drawings for your projects, at special rates for companies.">تصميم ومخططات تنفيذية لمشاريعكم، بأسعار خاصة للشركات.</p><a class="btn wa" href="https://wa.me/905387736522" data-firm="1" data-en="Ask for the company rate">اطلب عرض الشركات</a></div>
+    <div class="firm"><h3>للشركات والمكاتب الهندسية</h3><p>تصميم ومخططات تنفيذية لمشاريعكم، بأسعار خاصة للشركات.</p><a class="btn wa" href="https://wa.me/905387736522" data-firm="1">اطلب عرض الشركات</a></div>
   </div>
 </section>
 
@@ -170,12 +176,12 @@ a{color:inherit}img{display:block;max-width:100%}
 @media(max-width:800px){.steps{grid-template-columns:minmax(0,1fr)}.steps li{border-top:0;border-inline-start:1px solid var(--gold);padding:0 0 32px;padding-inline-start:28px;margin-inline-start:7px}.steps li:last-child{padding-bottom:0}.steps li::before{top:9px;inset-inline-start:-8px}}
 </style>
 <section id="how" class="band">
-  <h2 data-en="How we work">كيف نعمل</h2>
+  <h2>كيف نعمل</h2>
   <ol class="steps">
-    <li><h3 data-en="You send the details">ترسل لنا التفاصيل</h3><p data-en="Dimensions or plans, photos, and what you need.">القياسات أو المخططات، الصور، وما تحتاجه في التصميم.</p></li>
-    <li><h3 data-en="Furniture plan">مخطط الفرش</h3><p data-en="The layout with its dimensions, agreed before any 3D.">توزيع الأثاث مع القياسات، ونتفق عليه قبل التصميم ثلاثي الأبعاد.</p></li>
-    <li><h3 data-en="3D design">التصميم ثلاثي الأبعاد</h3><p data-en="Realistic images of the space, with revisions.">صور واقعية للمكان، مع التعديلات.</p></li>
-    <li><h3 data-en="Shop drawings">المخططات التنفيذية</h3><p data-en="Drawings the workshop can build from, when you ask for them.">مخططات جاهزة للورشة، عند طلبها.</p></li>
+    <li><h3>ترسل لنا التفاصيل</h3><p>القياسات أو المخططات، الصور، وما تحتاجه في التصميم.</p></li>
+    <li><h3>مخطط الفرش</h3><p>توزيع الأثاث مع القياسات، ونتفق عليه قبل التصميم ثلاثي الأبعاد.</p></li>
+    <li><h3>التصميم ثلاثي الأبعاد</h3><p>صور واقعية للمكان، مع التعديلات.</p></li>
+    <li><h3>المخططات التنفيذية</h3><p>مخططات جاهزة للورشة، عند طلبها.</p></li>
   </ol>
 </section>
 
@@ -195,19 +201,19 @@ footer a{display:inline-block;padding:9px 0;text-underline-offset:6px;text-decor
 @media(max-width:760px){#contact>.btn{width:100%}}
 </style>
 <section id="contact" class="band">
-  <h2 data-en="Tell us about your project">احكِ لنا عن مشروعك</h2>
-  <p data-en="Send what you want designed and its area on WhatsApp, and we will reply with the next step and a quote.">أرسل ما تريد تصميمه ومساحته على واتساب، ونرد عليك بالخطوة التالية وعرض السعر.</p>
-  <a class="btn wa" href="https://wa.me/905387736522" data-en="Message us on WhatsApp">راسلنا على واتساب</a>
+  <h2>احكِ لنا عن مشروعك</h2>
+  <p>أرسل ما تريد تصميمه ومساحته على واتساب، ونرد عليك بالخطوة التالية وعرض السعر.</p>
+  <a class="btn wa" href="https://wa.me/905387736522">راسلنا على واتساب</a>
   <footer>
     <img src="logo-white.webp" width="694" height="163" loading="lazy" alt="Studio Archiq">
     <div>
-      <span class="pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#c9975a" stroke-width="1.8" aria-hidden="true"><path d="M12 21.5c4.6-4.7 7-8.300 7-11.500a7 7 0 1 0-14 0c0 3.200 2.400 6.800 7 11.500z"/><circle cx="12" cy="10" r="2.600"/></svg><span data-en="Gaziantep, Türkiye">غازي عنتاب، تركيا</span></span>
+      <span class="pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#c9975a" stroke-width="1.8" aria-hidden="true"><path d="M12 21.5c4.6-4.7 7-8.300 7-11.500a7 7 0 1 0-14 0c0 3.200 2.400 6.800 7 11.500z"/><circle cx="12" cy="10" r="2.600"/></svg><span>غازي عنتاب، تركيا</span></span>
       <a href="tel:+905387736522" dir="ltr">+90 538 773 65 22</a>
       <a href="https://www.instagram.com/archiq.studio/" dir="ltr">Instagram</a>
     </div>
   </footer>
 </section>
-<a id="float" class="btn wa" href="https://wa.me/905387736522" data-en="WhatsApp">واتساب</a>
+<a id="float" class="btn wa" href="https://wa.me/905387736522">واتساب</a>
 <button id="up" type="button" aria-label="العودة إلى الأعلى"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg></button>
 
 <style>
@@ -221,82 +227,69 @@ dialog img{width:100%;height:100%;object-fit:contain}
 </style>
 <dialog id="box" aria-label="عرض الصورة">
   <img id="big" alt="">
-  <div class="bar"><span id="cap"></span><button id="prev" type="button" data-en="Previous">السابق</button><button id="next" type="button" data-en="Next">التالي</button><button id="shut" type="button" data-en="Close">إغلاق</button></div>
+  <div class="bar"><span id="cap"></span><button id="prev" type="button">السابق</button><button id="next" type="button">التالي</button><button id="shut" type="button">إغلاق</button></div>
 </dialog>
 
 <script>
 {
 // لإضافة عمل: ضع الصورة في img بثلاثة قياسات (480 و960 و1440)، أضف سطراً هنا، وعدّل data-from و data-to في القسم
 const works=[
- ['majlis','مجلس','Majlis'],
- ['green-wall','صالة عائلية','Family salon'],
- ['living','صالة المعيشة','Living room'],
- ['majlis-side','مجلس، جهة النافذة','Majlis, window side'],
- ['living-tv','المعيشة، جدار التلفزيون','Living room, TV wall'],
- ['majlis-top','مجلس، منظر علوي','Majlis, from above'],
- ['dining','غرفة الطعام','Dining room'],
- ['dining-art','اللوحة الدائرية المضيئة','Round lit artwork'],
- ['dining-side','غرفة الطعام، من الجانب','Dining room, side view'],
- ['dining-doors','غرفة الطعام، جهة الأبواب','Dining room, doors side'],
- ['open-view','صالون وطعام','Salon and dining'],
- ['open-dining','طاولة الطعام','Dining table'],
- ['open-buffet','البوفيه والمرآة المنقوشة','Buffet and engraved mirror'],
- ['open-hall','الممر','Hallway'],
- ['open-mirror','مرآة الممر','Hallway mirror'],
- ['stairs','الدرج والمصعد','Staircase and lift'],
- ['stairs-front','الدرج، من الأمام','Staircase, front view'],
- ['lift','المصعد','Lift'],
- ['bedroom-classic','غرفة نوم رئيسية، كلاسيك','Master bedroom, classic'],
- ['bedroom-modern','غرفة نوم رئيسية، مودرن','Master bedroom, modern'],
- ['wardrobe','غرفة الملابس','Dressing room'],
- ['bathroom','حمام رئيسي','Master bathroom'],
- ['vanity','حمام رئيسي، المغاسل','Master bathroom, vanity'],
- ['bath-stone','حمام كلاسيك بجدار حجري مضيء','Classic bathroom, backlit stone wall'],
- ['bath-stone-front','حمام كلاسيك، من الأمام','Classic bathroom, front view'],
- ['taj-corner','مبنى Taj Istanbul، الزاوية','Taj Istanbul, corner view'],
- ['taj-side','مبنى Taj Istanbul، الجانب','Taj Istanbul, side view'],
- ['facade-corner','مجمّع Tahir Eren','Tahir Eren complex'],
- ['facade-detail','Tahir Eren، تفاصيل الحجر','Tahir Eren, stonework'],
- ['office','مساحة العمل','Workspace'],
- ['office-reception','الاستقبال','Reception'],
- ['office-desks','طاولات الموظفين','Staff desks'],
- ['office-logo','جدار الشعار','Logo wall'],
- ['office-stairs','الدرج وركن القهوة','Stairs and coffee corner'],
- ['office-desk','تفاصيل المكتب','Desk detail'],
- ['salon','صالة بارتفاع طابقين','Double-height salon']
+ ['majlis','مجلس'],
+ ['green-wall','صالة عائلية'],
+ ['living','صالة المعيشة'],
+ ['majlis-side','مجلس، جهة النافذة'],
+ ['living-tv','المعيشة، جدار التلفزيون'],
+ ['majlis-top','مجلس، منظر علوي'],
+ ['dining','غرفة الطعام'],
+ ['dining-art','اللوحة الدائرية المضيئة'],
+ ['dining-side','غرفة الطعام، من الجانب'],
+ ['dining-doors','غرفة الطعام، جهة الأبواب'],
+ ['open-view','صالون وطعام'],
+ ['open-dining','طاولة الطعام'],
+ ['open-buffet','البوفيه والمرآة المنقوشة'],
+ ['open-hall','الممر'],
+ ['open-mirror','مرآة الممر'],
+ ['stairs','الدرج والمصعد'],
+ ['stairs-front','الدرج، من الأمام'],
+ ['lift','المصعد'],
+ ['bedroom-classic','غرفة نوم رئيسية، كلاسيك'],
+ ['bedroom-modern','غرفة نوم رئيسية، مودرن'],
+ ['wardrobe','غرفة الملابس'],
+ ['bathroom','حمام رئيسي'],
+ ['vanity','حمام رئيسي، المغاسل'],
+ ['bath-stone','حمام كلاسيك بجدار حجري مضيء'],
+ ['bath-stone-front','حمام كلاسيك، من الأمام'],
+ ['taj-corner','مبنى Taj Istanbul، الزاوية'],
+ ['taj-side','مبنى Taj Istanbul، الجانب'],
+ ['facade-corner','مجمّع Tahir Eren'],
+ ['facade-detail','Tahir Eren، تفاصيل الحجر'],
+ ['office','مساحة العمل'],
+ ['office-reception','الاستقبال'],
+ ['office-desks','طاولات الموظفين'],
+ ['office-logo','جدار الشعار'],
+ ['office-stairs','الدرج وركن القهوة'],
+ ['office-desk','تفاصيل المكتب'],
+ ['salon','صالة بارتفاع طابقين']
 ];
 const $=i=>document.getElementById(i),box=$('box');
-let en=false,at=0;
-const name=i=>works[i][en?2:1];
+let at=0;
+const name=i=>works[i][1];
 document.querySelectorAll('[data-from]').forEach(g=>{
   const a=+g.dataset.from,b=+g.dataset.to;
   g.innerHTML=works.slice(a,b).map(([f],k)=>`<button class="pic" type="button" data-i="${a+k}"><img loading="lazy" src="${f}-960.webp" srcset="${f}-480.webp 480w,${f}-960.webp 960w,${f}-1440.webp 1440w" sizes="(max-width:760px) 80vw,${a+k==10||a==35?44:a==6||a==10||a==21||a==25?22:30}vw" alt=""><span></span></button>`).join('');
 });
-const pics=[...document.querySelectorAll('.pic')],texts=[...document.querySelectorAll('[data-en]')];
-texts.forEach(e=>e.dataset.ar=e.textContent);
+const pics=[...document.querySelectorAll('.pic')];
 function show(i){at=(i+works.length)%works.length;$('big').src=`${works[at][0]}-1440.webp`;$('big').alt=$('cap').textContent=name(at)}
-function setLang(v){
-  en=v;const r=document.documentElement;r.lang=en?'en':'ar';r.dir=en?'ltr':'rtl';
-  texts.forEach(e=>e.textContent=en?e.dataset.en:e.dataset.ar);
-  $('lang').textContent=en?'العربية':'English';$('lang').lang=en?'ar':'en';$('up').ariaLabel=en?'Back to top':'العودة إلى الأعلى';
-  pics.forEach(b=>b.lastChild.textContent=b.firstChild.alt=name(+b.dataset.i));
-  document.querySelectorAll('.wa').forEach(a=>{
-    const m=a.dataset.firm?(en?'Hello, we are a company and would like your rate for design and shop drawings.':'مرحباً، نحن شركة ونريد عرضكم للتصميم والمخططات التنفيذية.')
-      :(en?'Hello, I would like a design.\nWhat I want designed: \nArea: ':'مرحباً، أريد تصميماً.\nالمطلوب تصميمه: \nالمساحة: ');
-    a.href='https://wa.me/905387736522?text='+encodeURIComponent(m)});
-  try{localStorage.setItem('lang',en?'en':'ar')}catch(e){}
-}
-$('lang').onclick=()=>setLang(!en);
+pics.forEach(b=>b.lastChild.textContent=b.firstChild.alt=name(+b.dataset.i));
+document.querySelectorAll('.wa').forEach(a=>a.href='https://wa.me/905387736522?text='+encodeURIComponent(a.dataset.firm?'مرحباً، نحن شركة ونريد عرضكم للتصميم والمخططات التنفيذية.':'مرحباً، أريد تصميماً.\nالمطلوب تصميمه: \nالمساحة: '));
 pics.forEach(b=>b.onclick=()=>{show(+b.dataset.i);box.showModal()});
 $('prev').onclick=()=>show(at-1);$('next').onclick=()=>show(at+1);$('shut').onclick=()=>box.close();
-box.onkeydown=e=>{const d=e.key==='ArrowLeft'?1:e.key==='ArrowRight'?-1:0;if(d)show(at+(en?-d:d))};
+box.onkeydown=e=>{const d=e.key==='ArrowLeft'?1:e.key==='ArrowRight'?-1:0;if(d)show(at+d)};
 let x=0;$('big').ontouchstart=e=>x=e.touches[0].clientX;
-$('big').ontouchend=e=>{const d=e.changedTouches[0].clientX-x;if(Math.abs(d)>50)show(at+((d>0)!==en?1:-1))};
+$('big').ontouchend=e=>{const d=e.changedTouches[0].clientX-x;if(Math.abs(d)>50)show(at+(d>0?1:-1))};
 const seen=new Set(),io=new IntersectionObserver(l=>{l.forEach(e=>seen[e.isIntersecting?'add':'delete'](e.target));$('float').classList.toggle('on',!seen.size);$('up').classList.toggle('on',!seen.has(document.querySelector('.hero')))});
 io.observe(document.querySelector('.hero'));io.observe($('contact'));
 $('up').onclick=()=>scrollTo({top:0});
-let saved='ar';try{saved=localStorage.getItem('lang')||'ar'}catch(e){}
-setLang(saved==='en');
 }
 </script>
 </body>
