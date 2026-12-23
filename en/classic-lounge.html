@@ -36,17 +36,36 @@ a{color:inherit}img{display:block;max-width:100%}
 .band{padding:clamp(72px,10vw,150px) var(--side)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
+<style>
+html{scroll-padding-top:72px}
+.top{position:fixed;z-index:6;top:0;inset-inline:0;display:flex;align-items:center;gap:clamp(16px,2vw,32px);padding:14px var(--side);color:#fff;transition:background .3s,padding .3s}
+.top.on{background:#1e1e1ef2;padding-block:8px}
+.top a{text-decoration:none}.logo img{width:clamp(140px,13vw,190px);height:auto}
+.top nav{display:flex;gap:clamp(14px,1.9vw,32px);margin-inline-start:auto;font-weight:400;font-size:16px}
+.top nav a{display:flex;align-items:center;min-height:44px}.top nav a:hover{text-decoration:underline;text-underline-offset:8px}
+.lang{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;font:500 15px Alexandria,Arial,sans-serif;background:#1e1e1e66;border:1px solid #ffffff80}
+#burger{display:none;width:48px;height:48px;padding:0 11px;border:0;background:none;color:#fff;cursor:pointer;flex-direction:column;justify-content:center;gap:6px}
+#burger i{display:block;height:2px;background:currentColor}
+.ig{display:inline-grid!important;place-items:center;width:46px;height:46px;padding:0!important;border:1px solid #6b655f;color:#fff}.ig:hover{background:#8a5f2c;border-color:#8a5f2c}
+#menu{position:fixed;inset:0 0 0 auto;width:min(86vw,380px);height:100%;max-width:none;max-height:none;margin:0;padding:14px 24px 28px;border:0;background:#1e1e1e;color:#fff;overflow-y:auto}
+#menu[open]{display:flex;flex-direction:column;animation:slide .28s cubic-bezier(.2,.7,.2,1)}
+@keyframes slide{from{transform:translateX(100%)}}
+#menu::backdrop{background:#0009}
+#unmenu{align-self:flex-end;width:48px;height:48px;display:grid;place-items:center;border:0;background:none;color:#fff;cursor:pointer;margin-inline:-11px;direction:ltr}
+[dir=rtl] #unmenu{align-self:flex-start}
+#menu ul{margin:8px 0 28px}#menu li{border-bottom:1px solid #3d3a37}
+#menu li a{display:block;padding:14px 0;font-size:21px;font-weight:400;text-decoration:none}
+#menu div{display:flex;align-items:center;gap:14px;margin-top:auto}#menu .btn{min-height:46px;padding:4px 22px}
+@media(max-width:1000px){
+.top nav{display:none}#burger{display:flex;margin-inline:-11px 0}.top{justify-content:space-between;padding-block:8px}
+[dir=ltr] .lang{order:-2}[dir=ltr] .logo{order:-1}[dir=ltr] #burger{margin-inline:0 -11px}
+.lang{padding:0 12px}.logo img{width:138px}}
+</style>
 <style>:root{--deep:#2b2624;--warm:#2b2624}</style>
 </head>
 <body>
 
 <style>
-.top{position:absolute;z-index:2;inset-inline:var(--side);top:22px;display:flex;align-items:center;justify-content:space-between;gap:20px;color:#fff}
-.top img{width:clamp(150px,14vw,200px);height:auto}
-.top nav{display:flex;align-items:center;gap:clamp(12px,2.2vw,32px);font-weight:400;font-size:16px}
-.top nav a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
-.top nav a:hover{text-decoration:underline;text-underline-offset:8px}
-#lang{font:500 15px Alexandria,Arial,sans-serif;padding:0 16px;background:#1e1e1e66;border:1px solid #ffffff80}
 .hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr) min(54vw,88svh);min-height:min(100svh,1100px);background:var(--deep);color:#f3f0ea}
 .say{align-self:end;padding:130px var(--side) clamp(36px,7vh,72px);padding-inline-end:clamp(28px,4vw,64px)}
 .say p{max-width:30em;margin-top:18px;color:#dcdcd2}
@@ -58,17 +77,19 @@ a{color:inherit}img{display:block;max-width:100%}
 .pic:hover img{transform:scale(1.03)}
 .hero .pic{height:100%;aspect-ratio:auto;position:relative}
 .hero .pic img{position:absolute;inset:0;object-position:50% 100%}
-.hero .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(#141210b8,#14121000 24%)}
-@media(max-width:760px){.hero{display:flex;flex-direction:column;min-height:0}.hero .pic{order:-1}.hero .pic{height:auto;aspect-ratio:4/5;position:relative}.say{padding:30px var(--side) 48px}.opt{display:none!important}}
+.hero .pic::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(#141210b8,#14121000 24%)}
+@media(max-width:760px){.hero{display:flex;flex-direction:column;min-height:0}.hero .pic{order:-1}.hero .pic{height:auto;aspect-ratio:4/5;position:relative}.say{padding:30px var(--side) 48px}}
 </style>
 <section class="hero">
   <header class="top">
-    <a href="./"><img src="../logo-white.webp" width="694" height="163" alt="Studio Archiq"></a>
-    <nav><a class="opt" href="./#work">All work</a><a class="opt" href="./#services">Services</a><a class="opt" href="#contact">Contact</a><a id="lang" href="../classic-lounge" lang="ar" hreflang="ar">العربية</a></nav>
+    <button id="burger" type="button" aria-label="Open menu" aria-haspopup="dialog"><i></i><i></i><i></i></button>
+    <a class="logo" href="./"><img src="../logo-white.webp" width="694" height="163" alt="Studio Archiq"></a>
+    <nav><a href="./#salons">Salons</a><a href="./#dining">Dining</a><a href="./#bedrooms">Bedrooms and bathrooms</a><a href="./#facades">Facades and offices</a><a href="./#services">Services</a><a href="#contact">Contact</a></nav>
+    <a class="lang" href="../classic-lounge" lang="ar" hreflang="ar">العربية</a>
   </header>
   <div class="say"><h1>Neoclassical salon</h1><p>Cream cornices and panelling, black doorways, a crystal chandelier and touches of burgundy.</p>
     <dl class="facts" aria-label="Project facts"><div><dt>Type</dt><dd>Interior design</dd></div><div><dt>Space</dt><dd>Salon and entrance</dd></div><div><dt>Colours</dt><dd>Cream, black, burgundy</dd></div></dl></div>
-  <button class="pic" type="button" data-i="0"><img fetchpriority=high src="../classic-lounge-960.webp" srcset="../classic-lounge-480.webp 480w,../classic-lounge-960.webp 960w,../classic-lounge-1440.webp 1440w" sizes="(max-width:760px) 100vw,54vw" alt="The salon and chandelier"></button>
+  <button class="pic" type="button" data-i="0"><img fetchpriority=high src="../classic-lounge-960.webp" srcset="../classic-lounge-480.webp 480w,../classic-lounge-960.webp 960w,../classic-lounge-1440.webp 1440w" sizes="(max-width:760px) 64vw,54vw" alt="The salon and chandelier"></button>
 </section>
 
 <style>
@@ -102,12 +123,12 @@ a{color:inherit}img{display:block;max-width:100%}
 @media(max-width:1000px){.row{--n:2!important}}
 @media(max-width:760px){.row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*var(--side));padding-inline:var(--side);scroll-padding-inline:var(--side);scrollbar-width:none}.row::-webkit-scrollbar{display:none}.row article{flex:0 0 80%;scroll-snap-align:start}}
 </style>
-<section class="band light" style="background:#ebe4da;color:#1e1e1e"><div><h2>The fireplace wall</h2><p>White marble from the floor to the cornice holds the fireplace and the TV. On both sides, wall lights with burgundy tassels.</p><h3>Materials</h3><ul class="mats"><li><img loading="lazy" src="../mat-carrara.webp" width="320" height="320" alt=""><span>White marble</span></li><li><img loading="lazy" src="../mat-lattice.webp" width="320" height="320" alt=""><span>Lit plaster lattice</span></li><li><img loading="lazy" src="../mat-black.webp" width="320" height="320" alt=""><span>Black wood</span></li><li><img loading="lazy" src="../mat-tassel.webp" width="320" height="320" alt=""><span>Burgundy tassels</span></li></ul></div><button class="pic" type="button" data-i="1"><img loading=lazy src="../classic-tv-960.webp" srcset="../classic-tv-480.webp 480w,../classic-tv-960.webp 960w,../classic-tv-1440.webp 1440w" sizes="(max-width:760px) 100vw,46vw" alt="Fireplace and TV wall"></button></section>
-<section class="band trio" style="--tb:var(--deep);--tc:#f8ede6"><h2>The mirror wall</h2><p>An aged mirror in a carved frame reflects the fireplace opposite.</p><div class="row" style="--n:2"><article><button class="pic" type="button" data-i="2"><img loading=lazy src="../classic-mirror-960.webp" srcset="../classic-mirror-480.webp 480w,../classic-mirror-960.webp 960w,../classic-mirror-1440.webp 1440w" sizes="(max-width:760px) 80vw,30vw" alt="Console and two artworks"></button><h3>Console and two artworks</h3><p>Two relief artworks hang in front of the mirror, above a white console.</p></article><article><button class="pic" type="button" data-i="3"><img loading=lazy src="../classic-console-960.webp" srcset="../classic-console-480.webp 480w,../classic-console-960.webp 960w,../classic-console-1440.webp 1440w" sizes="(max-width:760px) 80vw,30vw" alt="The salon corner"></button><h3>The corner</h3><p>Black doorways mark the routes between pale panels.</p></article></div></section>
-<section class="band trio" style="--tb:#fff;--tc:#1e1e1e"><h2>The doorways</h2><p>Fluted columns and wide black frames around the openings.</p><div class="row" style="--n:2"><article><button class="pic" type="button" data-i="4"><img loading=lazy src="../classic-column-960.webp" srcset="../classic-column-480.webp 480w,../classic-column-960.webp 960w,../classic-column-1440.webp 1440w" sizes="(max-width:760px) 80vw,30vw" alt="Column and panel"></button><h3>Column and panel</h3><p>A classic column beside a painting with lit edges.</p></article><article><button class="pic" type="button" data-i="5"><img loading=lazy src="../classic-lobby-960.webp" srcset="../classic-lobby-480.webp 480w,../classic-lobby-960.webp 960w,../classic-lobby-1440.webp 1440w" sizes="(max-width:760px) 80vw,30vw" alt="The entrance"></button><h3>The entrance</h3><p>A painting with its own light at the end of the opening.</p></article></div></section>
+<section class="band light" style="background:#ebe4da;color:#1e1e1e"><div><h2>The fireplace wall</h2><p>White marble from the floor to the cornice holds the fireplace and the TV. On both sides, wall lights with burgundy tassels.</p><h3>Materials</h3><ul class="mats"><li><img loading="lazy" src="../mat-carrara.webp" width="320" height="320" alt=""><span>White marble</span></li><li><img loading="lazy" src="../mat-lattice.webp" width="320" height="320" alt=""><span>Lit plaster lattice</span></li><li><img loading="lazy" src="../mat-black.webp" width="320" height="320" alt=""><span>Black wood</span></li><li><img loading="lazy" src="../mat-tassel.webp" width="320" height="320" alt=""><span>Burgundy tassels</span></li></ul></div><button class="pic" type="button" data-i="1"><img loading=lazy src="../classic-tv-960.webp" srcset="../classic-tv-480.webp 480w,../classic-tv-960.webp 960w,../classic-tv-1440.webp 1440w" sizes="(max-width:760px) 64vw,46vw" alt="Fireplace and TV wall"></button></section>
+<section class="band trio" style="--tb:var(--deep);--tc:#f8ede6"><h2>The mirror wall</h2><p>An aged mirror in a carved frame reflects the fireplace opposite.</p><div class="row" style="--n:2"><article><button class="pic" type="button" data-i="2"><img loading=lazy src="../classic-mirror-960.webp" srcset="../classic-mirror-480.webp 480w,../classic-mirror-960.webp 960w,../classic-mirror-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="Console and two artworks"></button><h3>Console and two artworks</h3><p>Two relief artworks hang in front of the mirror, above a white console.</p></article><article><button class="pic" type="button" data-i="3"><img loading=lazy src="../classic-console-960.webp" srcset="../classic-console-480.webp 480w,../classic-console-960.webp 960w,../classic-console-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="The salon corner"></button><h3>The corner</h3><p>Black doorways mark the routes between pale panels.</p></article></div></section>
+<section class="band trio" style="--tb:#fff;--tc:#1e1e1e"><h2>The doorways</h2><p>Fluted columns and wide black frames around the openings.</p><div class="row" style="--n:2"><article><button class="pic" type="button" data-i="4"><img loading=lazy src="../classic-column-960.webp" srcset="../classic-column-480.webp 480w,../classic-column-960.webp 960w,../classic-column-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="Column and panel"></button><h3>Column and panel</h3><p>A classic column beside a painting with lit edges.</p></article><article><button class="pic" type="button" data-i="5"><img loading=lazy src="../classic-lobby-960.webp" srcset="../classic-lobby-480.webp 480w,../classic-lobby-960.webp 960w,../classic-lobby-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="The entrance"></button><h3>The entrance</h3><p>A painting with its own light at the end of the opening.</p></article></div></section>
 
 
-<a class="band more" href="bedroom-dressing"><div><span>Another project</span><b>Bedroom suite with dressing room</b></div><img loading="lazy" src="../suite-bed-480.webp" width="480" height="600" alt=""></a>
+<a class="band more" href="majlis"><div><span>Another project</span><b>Majlis with a rippled chandelier</b></div><img loading="lazy" src="../majlis-480.webp" width="480" height="600" alt=""></a>
 <style>
 #contact{background:#1e1e1e;color:#fff;padding-bottom:32px}
 #contact h2{font-size:clamp(38px,6.4vw,92px)}
@@ -132,13 +153,18 @@ footer a{display:inline-block;padding:9px 0;text-underline-offset:6px;text-decor
     <div>
       <span class="pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#c9975a" stroke-width="1.8" aria-hidden="true"><path d="M12 21.5c4.6-4.7 7-8.300 7-11.500a7 7 0 1 0-14 0c0 3.200 2.400 6.800 7 11.500z"/><circle cx="12" cy="10" r="2.600"/></svg><span>Gaziantep, Türkiye</span></span>
       <a href="tel:+905387736522" dir="ltr">+90 538 773 65 22</a>
-      <a href="https://www.instagram.com/archiq.studio/" dir="ltr">Instagram</a>
+      <a class="ig" href="https://www.instagram.com/archiq.studio/" aria-label="Instagram"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".7" fill="currentColor"/></svg></a>
     </div>
   </footer>
 </section>
 <a id="float" class="btn wa" href="https://wa.me/905387736522">WhatsApp</a>
 <button id="up" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg></button>
 
+<dialog id="menu" aria-label="Sections">
+  <button id="unmenu" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <ul><li><a href="./#apartment">The complete apartment</a></li><li><a href="./#salons">Salons</a></li><li><a href="./#dining">Dining</a></li><li><a href="./#bedrooms">Bedrooms and bathrooms</a></li><li><a href="./#facades">Facades and offices</a></li><li><a href="./#services">Services</a></li><li><a href="./#how">How we work</a></li><li><a href="#contact">Contact</a></li></ul>
+  <div><a class="btn wa" href="https://wa.me/905387736522">WhatsApp</a><a class="ig" href="https://www.instagram.com/archiq.studio/" aria-label="Instagram"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".7" fill="currentColor"/></svg></a><a href="../classic-lounge" lang="ar">العربية</a></div>
+</dialog>
 <style>
 dialog{width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#141210;color:#fff}
 dialog[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
@@ -168,6 +194,19 @@ document.querySelectorAll('.wa').forEach(a=>a.href='https://wa.me/905387736522?t
 const seen=new Set(),hero=document.querySelector('.hero'),io=new IntersectionObserver(l=>{l.forEach(e=>seen[e.isIntersecting?'add':'delete'](e.target));$('float').classList.toggle('on',!seen.size);$('up').classList.toggle('on',!seen.has(hero))});
 io.observe(hero);io.observe($('contact'));
 $('up').onclick=()=>scrollTo({top:0});
+}
+</script>
+<script>
+{
+const m=document.getElementById('menu'),t=document.querySelector('.top'),f=()=>t.classList.toggle('on',scrollY>40);
+document.getElementById('burger').onclick=()=>m.showModal();
+document.getElementById('unmenu').onclick=()=>m.close();
+m.onclick=e=>{if(e.target===m||e.target.closest('a'))m.close()};
+addEventListener('scroll',f,{passive:true});f();
+// صورة انقطع تحميلها: جرّبها مرة تانية بالقياس الوسط
+const again=i=>{if(i.dataset.r||!i.src)return;i.dataset.r=1;const s=i.src.replace('-1440.','-960.');i.removeAttribute('srcset');setTimeout(()=>i.src=s+'?r=1',800)};
+addEventListener('error',e=>{if(e.target.tagName==='IMG')again(e.target)},true);
+document.querySelectorAll('img').forEach(i=>{if(i.complete&&i.src&&!i.naturalWidth&&i.loading!=='lazy')again(i)});
 }
 </script>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ce336c304b5b47f696cfbeab332bf960"}'></script>
