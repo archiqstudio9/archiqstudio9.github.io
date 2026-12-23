@@ -2,8 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://archiqstudio.net/</loc></url>
 <url><loc>https://archiqstudio.net/en/</loc></url>
-<url><loc>https://archiqstudio.net/apartment</loc></url>
-<url><loc>https://archiqstudio.net/en/apartment</loc></url>
 <url><loc>https://archiqstudio.net/family-lounge</loc></url>
 <url><loc>https://archiqstudio.net/en/family-lounge</loc></url>
 <url><loc>https://archiqstudio.net/salon-staircase</loc></url>
@@ -12,16 +10,22 @@
 <url><loc>https://archiqstudio.net/en/classic-lounge</loc></url>
 <url><loc>https://archiqstudio.net/majlis</loc></url>
 <url><loc>https://archiqstudio.net/en/majlis</loc></url>
-<url><loc>https://archiqstudio.net/salon-dining</loc></url>
-<url><loc>https://archiqstudio.net/en/salon-dining</loc></url>
-<url><loc>https://archiqstudio.net/dining-room</loc></url>
-<url><loc>https://archiqstudio.net/en/dining-room</loc></url>
+<url><loc>https://archiqstudio.net/living-room</loc></url>
+<url><loc>https://archiqstudio.net/en/living-room</loc></url>
 <url><loc>https://archiqstudio.net/master-suite</loc></url>
 <url><loc>https://archiqstudio.net/en/master-suite</loc></url>
 <url><loc>https://archiqstudio.net/bedroom-dressing</loc></url>
 <url><loc>https://archiqstudio.net/en/bedroom-dressing</loc></url>
+<url><loc>https://archiqstudio.net/bedrooms</loc></url>
+<url><loc>https://archiqstudio.net/en/bedrooms</loc></url>
 <url><loc>https://archiqstudio.net/bathrooms</loc></url>
 <url><loc>https://archiqstudio.net/en/bathrooms</loc></url>
+<url><loc>https://archiqstudio.net/salon-dining</loc></url>
+<url><loc>https://archiqstudio.net/en/salon-dining</loc></url>
+<url><loc>https://archiqstudio.net/dining-room</loc></url>
+<url><loc>https://archiqstudio.net/en/dining-room</loc></url>
+<url><loc>https://archiqstudio.net/kitchen-dining</loc></url>
+<url><loc>https://archiqstudio.net/en/kitchen-dining</loc></url>
 <url><loc>https://archiqstudio.net/facades</loc></url>
 <url><loc>https://archiqstudio.net/en/facades</loc></url>
 <url><loc>https://archiqstudio.net/office</loc></url>

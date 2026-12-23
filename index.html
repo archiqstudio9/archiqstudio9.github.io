@@ -56,7 +56,7 @@ html{scroll-padding-top:72px}
 #menu ul{margin:8px 0 28px}#menu li{border-bottom:1px solid #3d3a37}
 #menu li a{display:block;padding:14px 0;font-size:21px;font-weight:400;text-decoration:none}
 #menu div{display:flex;align-items:center;gap:14px;margin-top:auto}#menu .btn{min-height:46px;padding:4px 22px}
-@media(max-width:1000px){
+@media(max-width:1180px){
 .top nav{display:none}#burger{display:flex;margin-inline:-11px 0}.top{justify-content:space-between;padding-block:8px}
 [dir=ltr] .lang{order:-2}[dir=ltr] .logo{order:-1}[dir=ltr] #burger{margin-inline:0 -11px}
 .lang{padding:0 12px}.logo img{width:138px}}
@@ -88,7 +88,7 @@ html{scroll-padding-top:72px}
   <header class="top">
     <button id="burger" type="button" aria-label="فتح القائمة" aria-haspopup="dialog"><i></i><i></i><i></i></button>
     <a class="logo" href="./"><img src="logo-white.webp" width="694" height="163" alt="Studio Archiq"></a>
-    <nav><a href="./#salons">الصالات</a><a href="./#dining">الطعام</a><a href="./#bedrooms">النوم والحمامات</a><a href="./#facades">الواجهات والمكاتب</a><a href="./#services">الخدمات</a><a href="#contact">تواصل</a></nav>
+    <nav><a href="./#salons">صالات المعيشة</a><a href="./#bedrooms">غرف النوم</a><a href="./#bathrooms">الحمامات</a><a href="./#dining">المطبخ والطعام</a><a href="./#facades">الواجهات</a><a href="./#offices">المكاتب</a><a href="./#services">الخدمات</a><a href="#contact">تواصل</a></nav>
     <a class="lang" href="en/" lang="en" hreflang="en">English</a>
   </header>
   <div class="say">
@@ -102,46 +102,49 @@ html{scroll-padding-top:72px}
 <style>
 .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 48px;align-items:end;margin-bottom:clamp(28px,4vw,60px)}
 .head p{max-width:32em;opacity:.86}
-.flat{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);background:#34453a;color:#f3f0ea}
+.flat{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);background:#2f3a33;color:#f3f0ea}
 .flat>a img{width:100%;height:100%;min-height:min(92vh,860px);object-fit:cover;object-position:50% 100%}
 .flat>div{display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(48px,6vw,96px) var(--side);padding-inline-start:clamp(28px,5vw,80px)}
-.flat p{margin:16px 0 28px;max-width:28em;color:#dcdcd2}.flat .btn{align-self:flex-start}
+.flat b{margin-top:16px;font-size:clamp(20px,1.7vw,25px);font-weight:400}.flat p{margin:8px 0 28px;max-width:28em;color:#dcdcd2}.flat .btn{align-self:flex-start}
 .mini{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:auto;padding-bottom:48px}.mini img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
 .cards{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:clamp(14px,1.8vw,28px)}
 .card{display:block;text-decoration:none}.card div{overflow:hidden;aspect-ratio:var(--r,4/5)}
 .card img{width:100%;height:100%;object-fit:cover;object-position:50% 100%;transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}.card:hover img{transform:scale(1.035)}
 .card b{display:block;margin-top:16px;font-size:clamp(20px,1.7vw,25px);font-weight:400;line-height:1.5}.card span{font-size:16px;opacity:.8}
 .card:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:8px}
-.step .card:nth-child(even){margin-top:clamp(32px,5vw,80px)}
-.duo{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}.duo .card{display:flex;flex-direction:column}.duo .card div{flex:1;aspect-ratio:auto;height:clamp(420px,46vw,720px);flex:none}
-.duo.flip{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)}
-@media(max-width:1000px){.step{--n:2!important}}
+.cards{row-gap:clamp(36px,4vw,64px)}
+.five{grid-template-columns:repeat(6,minmax(0,1fr))}.five .card{grid-column:span 2}.five .card:nth-child(-n+2){grid-column:span 3}.five .card:nth-child(-n+2) div{aspect-ratio:1}
+.all{display:inline-flex;align-items:center;min-height:48px;margin-top:28px;font-weight:500;text-underline-offset:8px}
 @media(max-width:760px){
 .head{display:block}.head p{margin-top:8px}
 .flat{display:block}.flat>a img{min-height:0;aspect-ratio:1}.flat>div{padding:36px var(--side) 56px}.mini{order:3;margin:32px 0 0;padding:0}.flat .btn{width:100%}
 .cards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*var(--side));padding-inline:var(--side);scroll-padding-inline:var(--side);scrollbar-width:none}.cards::-webkit-scrollbar{display:none}
-.card,.duo .card{flex:0 0 80%;scroll-snap-align:start;display:block}.card div,.duo .card div{aspect-ratio:4/5;height:auto}.step .card:nth-child(even){margin-top:0}}
+.card{flex:0 0 80%;scroll-snap-align:start;display:block}.card div,.five .card:nth-child(-n+2) div{aspect-ratio:4/5}}
 </style>
 <main id="work">
-  <section class="flat" id="apartment">
-    <a href="apartment" aria-label="شقة سكنية كاملة"><img loading=lazy src="flat-salon-960.webp" srcset="flat-salon-480.webp 480w,flat-salon-960.webp 960w,flat-salon-1440.webp 1440w" sizes="(max-width:760px) 64vw,56vw" alt=""></a>
-    <div><div class="mini"><img loading=lazy src="flat-dining-960.webp" srcset="flat-dining-480.webp 480w,flat-dining-960.webp 960w,flat-dining-1440.webp 1440w" sizes="(max-width:760px) 30vw,12vw" alt=""><img loading=lazy src="flat-entrance-960.webp" srcset="flat-entrance-480.webp 480w,flat-entrance-960.webp 960w,flat-entrance-1440.webp 1440w" sizes="(max-width:760px) 30vw,12vw" alt=""><img loading=lazy src="flat-pink-960.webp" srcset="flat-pink-480.webp 480w,flat-pink-960.webp 960w,flat-pink-1440.webp 1440w" sizes="(max-width:760px) 30vw,12vw" alt=""></div><h2>شقة سكنية كاملة</h2><p>من المدخل حتى غرف النوم: خشب وبيج في كل الشقة، ولون مختلف يميّز كل غرفة.</p><a class="btn" href="apartment">شاهد الشقة كاملة</a></div>
-  </section>
   <section class="band" id="salons" style="background:#ebe4da;color:#1e1e1e">
-    <header class="head"><h2>الصالات والمجالس</h2><p>ارتفاعات عالية وخشب ورخام، من النيوكلاسيك حتى المودرن.</p></header>
-    <div class="cards step" style="--n:4"><a class="card" href="family-lounge"><div><img loading=lazy src="lounge-front-960.webp" srcset="lounge-front-480.webp 480w,lounge-front-960.webp 960w,lounge-front-1440.webp 1440w" sizes="(max-width:760px) 56vw,22vw" alt=""></div><b>صالة معيشة بارتفاع طابقين</b><span>بيج وخشب فاتح وأخضر</span></a><a class="card" href="salon-staircase"><div><img loading=lazy src="stair-main-960.webp" srcset="stair-main-480.webp 480w,stair-main-960.webp 960w,stair-main-1440.webp 1440w" sizes="(max-width:760px) 56vw,22vw" alt=""></div><b>صالون مع درج ومصعد</b><span>برونزي وبيج وخشب</span></a><a class="card" href="classic-lounge"><div><img loading=lazy src="classic-lounge-960.webp" srcset="classic-lounge-480.webp 480w,classic-lounge-960.webp 960w,classic-lounge-1440.webp 1440w" sizes="(max-width:760px) 56vw,22vw" alt=""></div><b>صالون نيوكلاسيك</b><span>كريم وأسود وخمري</span></a><a class="card" href="majlis"><div><img loading=lazy src="majlis-960.webp" srcset="majlis-480.webp 480w,majlis-960.webp 960w,majlis-1440.webp 1440w" sizes="(max-width:760px) 56vw,22vw" alt=""></div><b>مجلس بثريا متموجة</b><span>أبيض وبيج وبني</span></a></div>
-  </section>
-  <section class="band" id="dining" style="background:#4e1f1e;color:#f8efe9">
-    <header class="head"><h2>الطعام</h2><p>غرفة مستقلة، أو مساحة مفتوحة على الصالون.</p></header>
-    <div class="cards duo" style="--n:2"><a class="card" href="salon-dining"><div><img loading=lazy src="salon-dining-front-960.webp" srcset="salon-dining-front-480.webp 480w,salon-dining-front-960.webp 960w,salon-dining-front-1440.webp 1440w" sizes="(max-width:760px) 56vw,50vw" alt=""></div><b>صالون وطعام في مساحة مفتوحة</b><span>بيج وخشب وخمري</span></a><a class="card" href="dining-room"><div><img loading=lazy src="dining-960.webp" srcset="dining-480.webp 480w,dining-960.webp 960w,dining-1440.webp 1440w" sizes="(max-width:760px) 56vw,50vw" alt=""></div><b>غرفة طعام بلوحة مضيئة</b><span>رمادي دافئ وخشب داكن</span></a></div>
+    <header class="head"><h2>صالات المعيشة</h2><p>صالات ومجالس، من النيوكلاسيك حتى المودرن.</p></header>
+    <div class="cards five" style="--n:5"><a class="card" href="family-lounge"><div><img loading=lazy src="lounge-front-960.webp" srcset="lounge-front-480.webp 480w,lounge-front-960.webp 960w,lounge-front-1440.webp 1440w" sizes="(max-width:760px) 56vw,46vw" alt="صالة معيشة بارتفاع طابقين"></div><b>صالة معيشة بارتفاع طابقين</b><span>بيج وخشب فاتح وأخضر</span></a><a class="card" href="salon-staircase"><div><img loading=lazy src="stair-main-960.webp" srcset="stair-main-480.webp 480w,stair-main-960.webp 960w,stair-main-1440.webp 1440w" sizes="(max-width:760px) 56vw,46vw" alt="صالون مع درج ومصعد"></div><b>صالون مع درج ومصعد</b><span>برونزي وبيج وخشب</span></a><a class="card" href="classic-lounge"><div><img loading=lazy src="classic-lounge-960.webp" srcset="classic-lounge-480.webp 480w,classic-lounge-960.webp 960w,classic-lounge-1440.webp 1440w" sizes="(max-width:760px) 56vw,46vw" alt="صالون نيوكلاسيك"></div><b>صالون نيوكلاسيك</b><span>كريم وأسود وخمري</span></a><a class="card" href="majlis"><div><img loading=lazy src="majlis-960.webp" srcset="majlis-480.webp 480w,majlis-960.webp 960w,majlis-1440.webp 1440w" sizes="(max-width:760px) 56vw,46vw" alt="مجلس بثريا متموجة"></div><b>مجلس بثريا متموجة</b><span>أبيض وبيج وبني</span></a><a class="card" href="living-room"><div><img loading=lazy src="flat-salon-960.webp" srcset="flat-salon-480.webp 480w,flat-salon-960.webp 960w,flat-salon-1440.webp 1440w" sizes="(max-width:760px) 56vw,46vw" alt="صالة معيشة بلوحة طبيعية"></div><b>صالة معيشة بلوحة طبيعية</b><span>بيج وخشب وأخضر</span></a></div>
   </section>
   <section class="band" id="bedrooms" style="background:#fff;color:#1e1e1e">
-    <header class="head"><h2>النوم والحمامات</h2><p>أجنحة كاملة مع الجلسة والدرسنج والحمام.</p></header>
-    <div class="cards" style="--n:3"><a class="card" href="master-suite"><div><img loading=lazy src="master-bed-960.webp" srcset="master-bed-480.webp 480w,master-bed-960.webp 960w,master-bed-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt=""></div><b>جناح نوم ماستر مع حمام</b><span>خشب دافئ ورخام وأخضر</span></a><a class="card" href="bedroom-dressing"><div><img loading=lazy src="suite-bed-960.webp" srcset="suite-bed-480.webp 480w,suite-bed-960.webp 960w,suite-bed-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt=""></div><b>جناح نوم مع جلسة ودرسنج</b><span>تراكوتا وكتان وخشب</span></a><a class="card" href="bathrooms"><div><img loading=lazy src="bath-cranes-960.webp" srcset="bath-cranes-480.webp 480w,bath-cranes-960.webp 960w,bath-cranes-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt=""></div><b>أربعة حمامات، لكل واحد طابعه</b><span>خشب وترافرتين ورخام</span></a></div>
+    <header class="head"><h2>غرف النوم</h2><p>أجنحة كاملة، وغرف لكل واحدة طابعها.</p></header>
+    <div class="cards five" style="--n:5"><a class="card" href="master-suite"><div><img loading=lazy src="master-bed-960.webp" srcset="master-bed-480.webp 480w,master-bed-960.webp 960w,master-bed-1440.webp 1440w" sizes="(max-width:760px) 56vw,46vw" alt="جناح نوم ماستر مع حمام"></div><b>جناح نوم ماستر مع حمام</b><span>خشب دافئ ورخام وأخضر</span></a><a class="card" href="bedroom-dressing"><div><img loading=lazy src="suite-bed-960.webp" srcset="suite-bed-480.webp 480w,suite-bed-960.webp 960w,suite-bed-1440.webp 1440w" sizes="(max-width:760px) 56vw,46vw" alt="جناح نوم مع جلسة ودرسنج"></div><b>جناح نوم مع جلسة ودرسنج</b><span>تراكوتا وكتان وخشب</span></a><a class="card" href="bedrooms#r2"><div><img loading=lazy src="flat-pink-960.webp" srcset="flat-pink-480.webp 480w,flat-pink-960.webp 960w,flat-pink-1440.webp 1440w" sizes="(max-width:760px) 56vw,46vw" alt="غرفة نوم بقوس وردي"></div><b>غرفة نوم بقوس وردي</b><span>وردي وأبيض</span></a><a class="card" href="bedrooms#r1"><div><img loading=lazy src="bedroom-classic-960.webp" srcset="bedroom-classic-480.webp 480w,bedroom-classic-960.webp 960w,bedroom-classic-1440.webp 1440w" sizes="(max-width:760px) 56vw,46vw" alt="غرفة نوم كلاسيك"></div><b>غرفة نوم كلاسيك</b><span>كريم وخشب وكريستال</span></a><a class="card" href="bedrooms#r5"><div><img loading=lazy src="bedroom-mural-960.webp" srcset="bedroom-mural-480.webp 480w,bedroom-mural-960.webp 960w,bedroom-mural-1440.webp 1440w" sizes="(max-width:760px) 56vw,46vw" alt="غرفة نوم بجدار مرسوم"></div><b>غرفة نوم بجدار مرسوم</b><span>أزرق ورمادي</span></a></div><a class="all" href="bedrooms">كل غرف النوم</a>
+  </section>
+  <section class="band" id="bathrooms" style="background:#5b3d2c;color:#f8ede6">
+    <header class="head"><h2>الحمامات</h2><p>رخام وترافرتين وخشب وحجر مضيء.</p></header>
+    <div class="cards six" style="--n:3"><a class="card" href="bathrooms"><div><img loading=lazy src="bath-cranes-960.webp" srcset="bath-cranes-480.webp 480w,bath-cranes-960.webp 960w,bath-cranes-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="حمام بطيور الكركي"></div><b>حمام بطيور الكركي</b><span>خشب ورخام أبيض</span></a><a class="card" href="bathrooms#r1"><div><img loading=lazy src="bath-onyx-960.webp" srcset="bath-onyx-480.webp 480w,bath-onyx-960.webp 960w,bath-onyx-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="حمام بحجر مضيء"></div><b>حمام بحجر مضيء</b><span>عسلي وخشب داكن</span></a><a class="card" href="bathrooms#r2"><div><img loading=lazy src="bath-travertine-960.webp" srcset="bath-travertine-480.webp 480w,bath-travertine-960.webp 960w,bath-travertine-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="حمام ترافرتين"></div><b>حمام ترافرتين</b><span>ترافرتين ورخام داكن</span></a><a class="card" href="bathrooms#r3"><div><img loading=lazy src="bath-violet-960.webp" srcset="bath-violet-480.webp 480w,bath-violet-960.webp 960w,bath-violet-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="مغسلة بعروق بنفسجية"></div><b>مغسلة بعروق بنفسجية</b><span>ترافرتين ورخام</span></a><a class="card" href="bathrooms#r5"><div><img loading=lazy src="flat-bath-960.webp" srcset="flat-bath-480.webp 480w,flat-bath-960.webp 960w,flat-bath-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="مغسلة رخام رمادي"></div><b>مغسلة رخام رمادي</b><span>رخام فاتح وخشب</span></a><a class="card" href="bathrooms#r6"><div><img loading=lazy src="flat-guest-960.webp" srcset="flat-guest-480.webp 480w,flat-guest-960.webp 960w,flat-guest-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="حمام الضيوف"></div><b>حمام الضيوف</b><span>خشب ورخام بني</span></a></div>
+  </section>
+  <section class="band" id="dining" style="background:#ebe4da;color:#1e1e1e">
+    <header class="head"><h2>المطبخ والطعام</h2><p>غرفة مستقلة، أو مساحة مفتوحة على الصالون.</p></header>
+    <div class="cards" style="--n:3"><a class="card" href="kitchen-dining"><div><img loading=lazy src="flat-kitchen-960.webp" srcset="flat-kitchen-480.webp 480w,flat-kitchen-960.webp 960w,flat-kitchen-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="مطبخ وغرفة طعام"></div><b>مطبخ وغرفة طعام</b><span>خشب ورخام وأخضر</span></a><a class="card" href="salon-dining"><div><img loading=lazy src="salon-dining-front-960.webp" srcset="salon-dining-front-480.webp 480w,salon-dining-front-960.webp 960w,salon-dining-front-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="صالون وطعام في مساحة مفتوحة"></div><b>صالون وطعام في مساحة مفتوحة</b><span>بيج وخشب وخمري</span></a><a class="card" href="dining-room"><div><img loading=lazy src="dining-960.webp" srcset="dining-480.webp 480w,dining-960.webp 960w,dining-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="غرفة طعام بلوحة مضيئة"></div><b>غرفة طعام بلوحة مضيئة</b><span>رمادي دافئ وخشب داكن</span></a></div>
   </section>
   <section class="band" id="facades" style="background:#2a4058;color:#f1f4f7">
-    <header class="head"><h2>الواجهات والمكاتب</h2><p>من الحجر المنقوش حتى مساحات العمل.</p></header>
-    <div class="cards duo flip" style="--n:2"><a class="card" href="office"><div><img loading=lazy src="work-desks-960.webp" srcset="work-desks-480.webp 480w,work-desks-960.webp 960w,work-desks-1440.webp 1440w" sizes="(max-width:760px) 56vw,50vw" alt=""></div><b>مكتب عمل تحت حديقة معلّقة</b><span>رمادي داكن وخشب وأخضر</span></a><a class="card" href="facades"><div><img loading=lazy src="face-payas-960.webp" srcset="face-payas-480.webp 480w,face-payas-960.webp 960w,face-payas-1440.webp 1440w" sizes="(max-width:760px) 56vw,50vw" alt=""></div><b>واجهات فلل ومبانٍ سكنية</b><span>حجر وأبيض وبني</span></a></div>
+    <header class="head"><h2>الواجهات</h2><p>مبانٍ سكنية وفلل، بالحجر والإضاءة.</p></header>
+    <div class="cards" style="--n:3"><a class="card" href="facades"><div><img loading=lazy src="face-payas-960.webp" srcset="face-payas-480.webp 480w,face-payas-960.webp 960w,face-payas-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="مبنى سكني، Payas"></div><b>مبنى سكني، Payas</b><span>أبيض وبني</span></a><a class="card" href="facades#r2"><div><img loading=lazy src="face-villa-960.webp" srcset="face-villa-480.webp 480w,face-villa-960.webp 960w,face-villa-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="فيلا بأقواس حجرية"></div><b>فيلا بأقواس حجرية</b><span>حجر وحديد مشغول</span></a><a class="card" href="facades#r4"><div><img loading=lazy src="taj-corner-960.webp" srcset="taj-corner-480.webp 480w,taj-corner-960.webp 960w,taj-corner-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="Taj Istanbul"></div><b>Taj Istanbul</b><span>زاوية مدوّرة ببلكونات</span></a></div>
+  </section>
+  <section class="flat" id="offices">
+    <a href="office" aria-label="مكتب عمل تحت حديقة معلّقة"><img loading=lazy src="work-desks-960.webp" srcset="work-desks-480.webp 480w,work-desks-960.webp 960w,work-desks-1440.webp 1440w" sizes="(max-width:760px) 64vw,56vw" alt=""></a>
+    <div><div class="mini"><img loading=lazy src="work-reception-960.webp" srcset="work-reception-480.webp 480w,work-reception-960.webp 960w,work-reception-1440.webp 1440w" sizes="(max-width:760px) 30vw,12vw" alt=""><img loading=lazy src="work-front-960.webp" srcset="work-front-480.webp 480w,work-front-960.webp 960w,work-front-1440.webp 1440w" sizes="(max-width:760px) 30vw,12vw" alt=""><img loading=lazy src="work-stairs-960.webp" srcset="work-stairs-480.webp 480w,work-stairs-960.webp 960w,work-stairs-1440.webp 1440w" sizes="(max-width:760px) 30vw,12vw" alt=""></div><h2>المكاتب</h2><b>مكتب عمل تحت حديقة معلّقة</b><p>استقبال خشبي، وطاولة عمل مشتركة تحت إضاءة سوداء تتدلى منها النباتات.</p><a class="btn" href="office">شاهد المكتب</a></div>
   </section>
 </main>
 
@@ -157,7 +160,7 @@ html{scroll-padding-top:72px}
 @media(max-width:900px){#services{display:block}#services>img{height:auto;aspect-ratio:1;object-position:50% 100%}.firm .btn{width:100%}}
 </style>
 <section id="services">
-  <img loading=lazy src="flat-kitchen-960.webp" srcset="flat-kitchen-480.webp 480w,flat-kitchen-960.webp 960w,flat-kitchen-1440.webp 1440w" sizes="(max-width:900px) 64vw,42vw" alt="">
+  <img loading=lazy src="suite-dressing-960.webp" srcset="suite-dressing-480.webp 480w,suite-dressing-960.webp 960w,suite-dressing-1440.webp 1440w" sizes="(max-width:900px) 64vw,42vw" alt="">
   <div class="text">
     <h2>الخدمات</h2>
     <ul>
@@ -221,7 +224,7 @@ footer a{display:inline-block;padding:9px 0;text-underline-offset:6px;text-decor
 
 <dialog id="menu" aria-label="الأقسام">
   <button id="unmenu" type="button" aria-label="إغلاق القائمة"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
-  <ul><li><a href="#apartment">الشقة الكاملة</a></li><li><a href="#salons">الصالات</a></li><li><a href="#dining">الطعام</a></li><li><a href="#bedrooms">النوم والحمامات</a></li><li><a href="#facades">الواجهات والمكاتب</a></li><li><a href="#services">الخدمات</a></li><li><a href="#how">كيف نعمل</a></li><li><a href="#contact">تواصل</a></li></ul>
+  <ul><li><a href="#salons">صالات المعيشة</a></li><li><a href="#bedrooms">غرف النوم</a></li><li><a href="#bathrooms">الحمامات</a></li><li><a href="#dining">المطبخ والطعام</a></li><li><a href="#facades">الواجهات</a></li><li><a href="#offices">المكاتب</a></li><li><a href="#services">الخدمات</a></li><li><a href="#how">كيف نعمل</a></li><li><a href="#contact">تواصل</a></li></ul>
   <div><a class="btn wa" href="https://wa.me/905387736522">واتساب</a><a class="ig" href="https://www.instagram.com/archiq.studio/" aria-label="Instagram"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".7" fill="currentColor"/></svg></a><a href="en/" lang="en">English</a></div>
 </dialog>
 
