@@ -80,22 +80,25 @@ html{scroll-padding-top:72px}
 @media(max-width:760px){.tri{display:block}.tri div{height:100%}.tri div+div{display:none}.tri img{object-position:50% 50%}.say{display:block}.say p{margin:12px 0 24px;font-size:16px}.say .btn{width:100%}.fields{grid-template-columns:auto auto;gap:0 20px;margin-top:22px;font-size:15px}.fields li{padding-top:10px}}
 </style>
 <style>
-.tri{display:block;will-change:transform;transform:translate(var(--mx,0),var(--my,0)) scale(calc(1.02 + var(--z,0)*.4));transform-origin:50% 40%;transition:transform .45s ease-out}
-.tri div,.tri div+div{display:block;position:absolute;inset:0;height:auto;opacity:0;animation:fade 16s linear -1.5s infinite}
+.hero{--h:clamp(600px,100svh,1100px)}
+.tri{display:block;inset:0 auto 0 auto;inset-inline-end:0;width:min(54%,calc(var(--h)*.86));overflow:hidden}
+.tri div,.tri div+div{display:block;position:absolute;inset:0;height:auto;opacity:0;animation:fade 16s linear -1.5s infinite;transform:translate(var(--mx,0),var(--my,0)) scale(calc(1.02 + var(--z,0)*.12));transition:transform .45s ease-out}
 .tri div:nth-child(2){animation-delay:6.5s}
-.tri img{object-position:50% 36%;animation:zoom 16s linear -1.5s infinite}
-.tri div:nth-child(2) img{object-position:50% 50%;animation-delay:6.5s}
+.tri img{object-position:50% 50%;animation:zoom 16s linear -1.5s infinite}
+.tri div:nth-child(2) img{animation-delay:6.5s}
 @keyframes fade{0%{opacity:0}9.4%,50%{opacity:1}59.4%,100%{opacity:0}}
-@keyframes zoom{0%{transform:scale(1)}59.4%,100%{transform:scale(1.2)}}
-.hero::after{background:linear-gradient(#14121099,#14121000 20%,#14121000 38%,#141210a6 66%,#141210e0 92%)}
-.say{opacity:calc(1 - var(--z,0)*1.5)}.say h1{font-size:clamp(32px,4.2vw,64px)}.say h1,.say p,.fields{text-shadow:0 1px 18px #141210b3}
-@media(max-width:760px){.tri{transform-origin:50% 35%}.tri div:nth-child(n) img{object-position:50% 50%}.tri div:first-child img{object-position:72% 50%}}
-@media(prefers-reduced-motion:reduce){.tri,.tri div,.tri img{animation:none;transform:none}.tri div:first-child{opacity:1}}
+@keyframes zoom{0%{transform:scale(1)}59.4%,100%{transform:scale(1.07)}}
+.hero::after{background:linear-gradient(#141210a6,#14121000 16%)}
+.say{inset-inline:var(--side) auto;width:calc(100% - var(--side) - min(54%,var(--h)*.86) - clamp(32px,4vw,80px));top:90px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:0}
+.say h1{font-size:clamp(34px,3.9vw,72px)}.say p{margin:22px 0 32px}
+.fields{align-self:stretch;grid-template-columns:auto auto;gap:0 24px;margin-top:44px}
+@media(max-width:760px){.hero{height:auto;max-height:none;min-height:0}.tri{position:relative;width:100%;aspect-ratio:4/5;max-height:64svh}.say{position:static;width:auto;display:block;padding:24px var(--side) 32px}.say h1{font-size:30px}.say p{margin:10px 0 20px}.fields{margin-top:22px}}
+@media(prefers-reduced-motion:reduce){.tri div,.tri img{animation:none;transform:none}.tri div:first-child{opacity:1}}
 </style>
 <section class="hero">
   <div class="tri">
-    <div><img fetchpriority=high src="stair-wall-960.webp" srcset="stair-wall-480.webp 480w,stair-wall-960.webp 960w,stair-wall-1440.webp 1440w" sizes="100vw" alt="صالون مودرن عالي السقف بثريا زجاج"></div>
-    <div><img loading=lazy src="master-tub-960.webp" srcset="master-tub-480.webp 480w,master-tub-960.webp 960w,master-tub-1440.webp 1440w" sizes="100vw" alt="حمام رئيسي مع مغطس أمام النافذة"></div>
+    <div><img fetchpriority=high src="stair-wall-960.webp" srcset="stair-wall-480.webp 480w,stair-wall-960.webp 960w,stair-wall-1440.webp 1440w" sizes="(max-width:760px) 100vw, 54vw" alt="صالون مودرن عالي السقف بثريا زجاج"></div>
+    <div><img loading=lazy src="master-tub-960.webp" srcset="master-tub-480.webp 480w,master-tub-960.webp 960w,master-tub-1440.webp 1440w" sizes="(max-width:760px) 100vw, 54vw" alt="حمام رئيسي مع مغطس أمام النافذة"></div>
   </div>
   <header class="top">
     <button id="burger" type="button" aria-label="فتح القائمة" aria-haspopup="dialog"><i></i><i></i><i></i></button>
