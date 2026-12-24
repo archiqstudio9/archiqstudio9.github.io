@@ -41,7 +41,7 @@ html{scroll-padding-top:72px}
 .top{position:fixed;z-index:6;top:0;inset-inline:0;display:flex;align-items:center;gap:clamp(16px,2vw,32px);padding:14px var(--side);color:#fff;transition:background .3s,padding .3s}
 .top.on{background:#1e1e1ef2;padding-block:8px}
 .top a{text-decoration:none}.logo img{width:clamp(140px,13vw,190px);height:auto}
-.top nav{display:flex;gap:clamp(14px,1.9vw,32px);margin-inline-start:auto;font-weight:400;font-size:16px}
+.top nav{display:flex;gap:clamp(12px,1.3vw,26px);margin-inline-start:auto;font-weight:400;font-size:15px;white-space:nowrap}
 .top nav a{display:flex;align-items:center;min-height:44px}.top nav a:hover{text-decoration:underline;text-underline-offset:8px}
 .lang{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;font:500 15px Alexandria,Arial,sans-serif;background:#1e1e1e66;border:1px solid #ffffff80}
 #burger{display:none;width:48px;height:48px;padding:0 11px;border:0;background:none;color:#fff;cursor:pointer;flex-direction:column;justify-content:center;gap:6px}
@@ -56,7 +56,7 @@ html{scroll-padding-top:72px}
 #menu ul{margin:8px 0 28px}#menu li{border-bottom:1px solid #3d3a37}
 #menu li a{display:block;padding:14px 0;font-size:21px;font-weight:400;text-decoration:none}
 #menu div{display:flex;align-items:center;gap:14px;margin-top:auto}#menu .btn{min-height:46px;padding:4px 22px}
-@media(max-width:1340px){
+@media(max-width:1240px){
 .top nav{display:none}#burger{display:flex;margin-inline:-11px 0}.top{justify-content:space-between;padding-block:8px}
 [dir=ltr] .lang{order:-2}[dir=ltr] .logo{order:-1}[dir=ltr] #burger{margin-inline:0 -11px}
 .lang{padding:0 12px}.logo img{width:138px}}
@@ -88,7 +88,7 @@ html{scroll-padding-top:72px}
   <header class="top">
     <button id="burger" type="button" aria-label="Open menu" aria-haspopup="dialog"><i></i><i></i><i></i></button>
     <a class="logo" href="./"><img src="../logo-white.webp" width="694" height="163" alt="Studio Archiq"></a>
-    <nav><a href="./#salons">Living rooms</a><a href="./#bedrooms">Bedrooms</a><a href="./#bathrooms">Bathrooms</a><a href="./#kitchens">Kitchens</a><a href="./#dining">Dining rooms</a><a href="./#facades">Facades</a><a href="./#offices">Offices</a><a href="./#services">Services</a><a href="#contact">Contact</a></nav>
+    <nav><a href="./#salons">Living rooms</a><a href="./#bedrooms">Bedrooms</a><a href="./#bathrooms">Bathrooms</a><a href="./#kitchens">Kitchens</a><a href="./#dining">Dining rooms</a><a href="./#facades">Facades</a><a href="./#landscape">Landscape</a><a href="./#offices">Offices</a><a href="./#services">Services</a><a href="#contact">Contact</a></nav>
     <a class="lang" href="../" lang="ar" hreflang="ar">العربية</a>
   </header>
   <div class="say">
@@ -139,6 +139,10 @@ button.card{display:block;width:100%;padding:0;border:0;background:none;color:in
     <h2>Facades</h2>
     <div class="cards" style="--n:3"><button class="card" type="button" data-f="facade-white"><div><img loading=lazy src="../facade-white-960.webp" srcset="../facade-white-480.webp 480w,../facade-white-960.webp 960w,../facade-white-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="White residential building"></div><b>White residential building</b></button><button class="card" type="button" data-f="facade-columns"><div><img loading=lazy src="../facade-columns-960.webp" srcset="../facade-columns-480.webp 480w,../facade-columns-960.webp 960w,../facade-columns-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="Facade with fluted columns"></div><b>Facade with fluted columns</b></button><button class="card" type="button" data-f="facade-tahir"><div><img loading=lazy src="../facade-tahir-960.webp" srcset="../facade-tahir-480.webp 480w,../facade-tahir-960.webp 960w,../facade-tahir-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="Tahir Eren"></div><b>Tahir Eren</b></button></div>
   </section>
+  <section class="band" id="landscape" style="background:#ebe4da;color:#1e1e1e">
+    <h2>Landscape</h2>
+    <div class="cards" style="--n:3"><button class="card" type="button" data-f="land-swing"><div><img loading=lazy src="../land-swing-960.webp" srcset="../land-swing-480.webp 480w,../land-swing-960.webp 960w,../land-swing-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="Swing under a bronze arch"></div><b>Swing under a bronze arch</b></button><button class="card" type="button" data-f="land-olive"><div><img loading=lazy src="../land-olive-960.webp" srcset="../land-olive-480.webp 480w,../land-olive-960.webp 960w,../land-olive-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="Olive tree in a round planter"></div><b>Olive tree in a round planter</b></button><button class="card" type="button" data-f="land-pergola"><div><img loading=lazy src="../land-pergola-960.webp" srcset="../land-pergola-480.webp 480w,../land-pergola-960.webp 960w,../land-pergola-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="Pergola with a fire pit"></div><b>Pergola with a fire pit</b></button></div>
+  </section>
   <section class="band" id="offices" style="background:#2f3a33;color:#f3f0ea">
     <h2>Offices</h2>
     <div class="cards" style="--n:3"><button class="card" type="button" data-f="work-desks"><div><img loading=lazy src="../work-desks-960.webp" srcset="../work-desks-480.webp 480w,../work-desks-960.webp 960w,../work-desks-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="Workspace"></div><b>Workspace</b></button><button class="card" type="button" data-f="work-reception"><div><img loading=lazy src="../work-reception-960.webp" srcset="../work-reception-480.webp 480w,../work-reception-960.webp 960w,../work-reception-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="Reception"></div><b>Reception</b></button><button class="card" type="button" data-f="work-stairs"><div><img loading=lazy src="../work-stairs-960.webp" srcset="../work-stairs-480.webp 480w,../work-stairs-960.webp 960w,../work-stairs-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="Stairs and coffee corner"></div><b>Stairs and coffee corner</b></button></div>
@@ -178,6 +182,19 @@ button.card{display:block;width:100%;padding:0;border:0;background:none;color:in
 .steps p{color:#5b5753;margin-top:6px;font-size:16px}
 @media(max-width:800px){.steps{grid-template-columns:minmax(0,1fr)}.steps li{border-top:0;border-inline-start:1px solid var(--gold);padding:0 0 32px;padding-inline-start:28px;margin-inline-start:7px}.steps li:last-child{padding-bottom:0}.steps li::before{top:9px;inset-inline-start:-8px}}
 </style>
+<style>
+#world{background:#1e1e1e;color:#fff;overflow:hidden}#world h2{margin-bottom:clamp(20px,2.5vw,36px)}
+#world div{direction:ltr}#world img{display:block;width:100%;max-width:1280px;height:auto;margin:auto}
+#world ul{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 32px;margin-top:clamp(24px,3vw,44px);font-size:18px}
+#world li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#c8914f;margin-inline-end:10px}
+@media(max-width:760px){#world img{width:128%;max-width:none;margin-inline:-14%}#world ul{justify-content:start;gap:8px 24px}}
+</style>
+<section class="band" id="world">
+  <h2>Our work around the world</h2>
+  <div><img loading="lazy" src="../map.svg" width="1200" height="560" alt="Our work around the world"></div>
+  <ul><li>Saudi Arabia</li><li>Qatar</li><li>Iraq</li><li>Syria</li><li>Türkiye</li><li>Pakistan</li><li>India</li><li>Germany</li><li>Kuwait</li><li>Australia</li><li>United States</li></ul>
+</section>
+
 <section id="how" class="band">
   <h2>How we work</h2>
   <ol class="steps">
@@ -221,7 +238,7 @@ footer a{display:inline-block;padding:9px 0;text-underline-offset:6px;text-decor
 
 <dialog id="menu" aria-label="Sections">
   <button id="unmenu" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
-  <ul><li><a href="#salons">Living rooms</a></li><li><a href="#bedrooms">Bedrooms</a></li><li><a href="#bathrooms">Bathrooms</a></li><li><a href="#kitchens">Kitchens</a></li><li><a href="#dining">Dining rooms</a></li><li><a href="#facades">Facades</a></li><li><a href="#offices">Offices</a></li><li><a href="#services">Services</a></li><li><a href="#how">How we work</a></li><li><a href="#contact">Contact</a></li></ul>
+  <ul><li><a href="#salons">Living rooms</a></li><li><a href="#bedrooms">Bedrooms</a></li><li><a href="#bathrooms">Bathrooms</a></li><li><a href="#kitchens">Kitchens</a></li><li><a href="#dining">Dining rooms</a></li><li><a href="#facades">Facades</a></li><li><a href="#landscape">Landscape</a></li><li><a href="#offices">Offices</a></li><li><a href="#services">Services</a></li><li><a href="#how">How we work</a></li><li><a href="#contact">Contact</a></li></ul>
   <div><a class="btn wa" href="https://wa.me/905387736522">WhatsApp</a><a class="ig" href="https://www.instagram.com/archiq.studio/" aria-label="Instagram"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".7" fill="currentColor"/></svg></a><a href="../" lang="ar">العربية</a></div>
 </dialog>
 <dialog id="box" aria-label="Photo"><img id="big" alt=""><p><span id="cap"></span><button id="prev" type="button" aria-label="Previous">‹</button><button id="next" type="button" aria-label="Next">›</button><button id="shut" type="button" aria-label="Close">×</button></p></dialog>
