@@ -88,17 +88,17 @@ html{scroll-padding-top:72px}
 .tri div+div img{animation-direction:alternate-reverse}
 @keyframes zoom{from{scale:1}to{scale:1.05}}
 .tri::after{content:"";position:absolute;inset:auto 0 -1px;height:44%;background:radial-gradient(38% 95% at 50% 100%,#1e1e1ee6,#1e1e1eb3 45%,#1e1e1e00),linear-gradient(#1e1e1e00 62%,#1e1e1e)}
-.say{position:relative;inset:auto;display:block;margin-top:calc(var(--p)*-.2);padding:0 var(--side) clamp(56px,6vw,96px);text-align:center}
+.say{position:relative;inset:auto;display:block;margin-top:calc(var(--p)*-.13);padding:0 var(--side) clamp(56px,6vw,96px);text-align:center}
 .say h1,.say p{text-shadow:0 1px 14px #1e1e1ecc}
-.say h1{font-size:clamp(44px,4.6vw,88px);line-height:1.2;margin-bottom:18px}.say p{max-width:46em;margin:0 auto 12px;font-size:clamp(17px,1.35vw,21px);line-height:1.8}.say .to{margin:6px auto 28px;font-weight:500;color:#ecc797}
-@media(max-width:760px){.tri{display:block;height:auto;width:100%;aspect-ratio:4/5;max-height:64svh}.tri::after{height:46%;background:linear-gradient(#1e1e1e00,#1e1e1ea6 55%,#1e1e1e)}.tri div,.tri div+div{position:absolute;inset:0;width:auto;opacity:0;animation:fade 16s linear -1.5s infinite}.tri div+div{animation-delay:6.5s}.say{margin-top:-84px}.say h1{font-size:40px;margin-bottom:12px}.say p{margin:0 auto 10px;font-size:17px}.say .to{margin:4px auto 20px}}
+.say h1{max-width:46em;margin:0 auto 12px;font-size:clamp(20px,1.75vw,30px);font-weight:500;line-height:1.7}.say p{max-width:46em;margin:0 auto 12px;font-size:clamp(17px,1.35vw,21px);line-height:1.8}.say .to{margin:6px auto 28px;font-weight:500;color:#ecc797}
+@media(max-width:760px){.tri{display:block;height:auto;width:100%;aspect-ratio:4/5;max-height:64svh}.tri::after{height:46%;background:linear-gradient(#1e1e1e00,#1e1e1ea6 55%,#1e1e1e)}.tri div,.tri div+div{position:absolute;inset:0;width:auto;opacity:0;animation:fade 16s linear -1.5s infinite}.tri div+div{animation-delay:6.5s}.say{margin-top:-56px}.say h1{font-size:20px;margin-bottom:10px}.say p{margin:0 auto 10px;font-size:17px}.say .to{margin:4px auto 20px}}
 @keyframes fade{0%{opacity:0}9.4%,50%{opacity:1}59.4%,100%{opacity:0}}
 @media(prefers-reduced-motion:reduce){.tri div,.tri img{animation:none!important;transform:none}.tri div:first-child{opacity:1}}
 </style>
 <section class="hero">
   <div class="tri">
     <div><img fetchpriority=high src="../stair-wall-960.webp" srcset="../stair-wall-480.webp 480w,../stair-wall-960.webp 960w,../stair-wall-1440.webp 1440w" sizes="(max-width:760px) 100vw, 50vw" alt="Modern high-ceilinged salon with a glass chandelier"></div>
-    <div><img loading=lazy src="../stair-main-960.webp" srcset="../stair-main-480.webp 480w,../stair-main-960.webp 960w,../stair-main-1440.webp 1440w" sizes="(max-width:760px) 100vw, 50vw" alt="Marble staircase with a glass railing"></div>
+    <div><img fetchpriority=high src="../stair-main-960.webp" srcset="../stair-main-480.webp 480w,../stair-main-960.webp 960w,../stair-main-1440.webp 1440w" sizes="(max-width:760px) 100vw, 50vw" alt="Marble staircase with a glass railing"></div>
   </div>
   <header class="top">
     <button id="burger" type="button" aria-label="Open menu" aria-haspopup="dialog"><i></i><i></i><i></i></button>
@@ -107,8 +107,7 @@ html{scroll-padding-top:72px}
     <a class="lang" href="../" lang="ar" hreflang="ar">العربية</a>
   </header>
   <div class="say">
-    <h1>Homes with presence</h1>
-    <p>At ARCHIQ Studio we design luxury with taste: marble with character, measured light, and wood that warms the room.</p>
+    <h1>At ARCHIQ Studio we design luxury with taste: marble with character, measured light, and wood that warms the room.</h1>
     <p>From the salon to the facade and garden, every detail is chosen to stay beautiful for years, and drawn to be built just as you saw it.</p>
     <p class="to">From Türkiye to the whole world.</p>
   </div>
@@ -185,7 +184,7 @@ button.card{display:block;width:100%;padding:0;border:0;background:none;color:in
 @media(max-width:760px){.text ul{display:block;margin-top:32px}.text>.btn{width:100%}}
 </style>
 <section id="services">
-  <img loading=lazy src="../stairs-front-960.webp" srcset="../stairs-front-480.webp 480w,../stairs-front-960.webp 960w,../stairs-front-1440.webp 1440w" sizes="(max-width:900px) 64vw,42vw" alt="">
+  <img loading=lazy src="../bed-detail-960.webp" srcset="../bed-detail-480.webp 480w,../bed-detail-960.webp 960w,../bed-detail-1440.webp 1440w" sizes="(max-width:900px) 64vw,42vw" alt="">
   <div class="text">
     <h2>Engineering office for architectural and interior design</h2>
     <p>We design villas and residential buildings, from the first plan to the shop drawings, for clients around the world.</p>
