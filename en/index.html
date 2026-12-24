@@ -115,6 +115,17 @@ html{scroll-padding-top:72px}
 </section>
 
 <style>
+#about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(32px,6vw,110px);align-items:start;background:#fff;color:#1e1e1e}
+#about h2{margin:0;font-size:clamp(38px,5.4vw,84px);line-height:1.2}
+#about p{margin:0 0 20px;font-size:clamp(18px,1.45vw,22px);line-height:1.85}#about p:last-child{margin:0;font-weight:500;color:#8a5a24}
+@media(max-width:760px){#about{display:block}#about h2{margin-bottom:22px}}
+</style>
+<section class="band" id="about">
+  <h2>Homes with presence</h2>
+  <div><p>At ARCHIQ Studio we design luxury with taste: marble with character, measured light, and wood that warms the room.</p><p>From the salon to the facade and garden, every detail is chosen to stay beautiful for years, and drawn to be built just as you saw it.</p><p>From Türkiye to the whole world.</p></div>
+</section>
+
+<style>
 .band>h2{margin-bottom:clamp(24px,3vw,48px)}
 .cards{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:clamp(14px,1.8vw,28px)}
 button.card{display:block;width:100%;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:start;cursor:zoom-in}.card div{overflow:hidden;aspect-ratio:var(--r,4/5)}
@@ -175,17 +186,6 @@ button.card{display:block;width:100%;padding:0;border:0;background:none;color:in
 .firm p{color:#d5cfc8;margin:4px 0 20px}
 @media(max-width:900px){#services{display:block}#services>img{height:auto;aspect-ratio:1;object-position:50% 100%}.firm .btn{width:100%}}
 </style>
-<style>
-#about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(32px,6vw,110px);align-items:start;background:#fff;color:#1e1e1e}
-#about h2{margin:0;font-size:clamp(38px,5.4vw,84px);line-height:1.2}
-#about p{margin:0 0 20px;font-size:clamp(18px,1.45vw,22px);line-height:1.85}#about p:last-child{margin:0;font-weight:500;color:#8a5a24}
-@media(max-width:760px){#about{display:block}#about h2{margin-bottom:22px}}
-</style>
-<section class="band" id="about">
-  <h2>Homes with presence</h2>
-  <div><p>At ARCHIQ Studio we design luxury with taste: marble with character, measured light, and wood that warms the room.</p><p>From the salon to the facade and garden, every detail is chosen to stay beautiful for years, and drawn to be built just as you saw it.</p><p>From Türkiye to the whole world.</p></div>
-</section>
-
 <section id="services">
   <img loading=lazy src="../stair-main-960.webp" srcset="../stair-main-480.webp 480w,../stair-main-960.webp 960w,../stair-main-1440.webp 1440w" sizes="(max-width:900px) 64vw,42vw" alt="">
   <div class="text">
