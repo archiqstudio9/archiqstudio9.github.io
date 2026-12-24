@@ -81,21 +81,20 @@ html{scroll-padding-top:72px}
 </style>
 <style>
 .tri{display:block;will-change:transform;transform:translate(var(--mx,0),var(--my,0)) scale(calc(1.02 + var(--z,0)*.4));transform-origin:50% 40%;transition:transform .45s ease-out}
-.tri div,.tri div+div{display:block;position:absolute;inset:0;height:auto;opacity:0;animation:fade 21s linear -1.5s infinite}
-.tri div:nth-child(2){animation-delay:5.5s}.tri div:nth-child(3){animation-delay:12.5s}
-.tri img{object-position:50% 42%;animation:zoom 21s linear -1.5s infinite}
-.tri div:nth-child(2) img{object-position:50% 45%;animation-delay:5.5s}.tri div:nth-child(3) img{object-position:50% 50%;animation-delay:12.5s}
-@keyframes fade{0%{opacity:0}7%,33.4%{opacity:1}40.4%,100%{opacity:0}}
-@keyframes zoom{0%{transform:scale(1)}40.4%,100%{transform:scale(1.2)}}
+.tri div,.tri div+div{display:block;position:absolute;inset:0;height:auto;opacity:0;animation:fade 16s linear -1.5s infinite}
+.tri div:nth-child(2){animation-delay:6.5s}
+.tri img{object-position:50% 36%;animation:zoom 16s linear -1.5s infinite}
+.tri div:nth-child(2) img{object-position:50% 50%;animation-delay:6.5s}
+@keyframes fade{0%{opacity:0}9.4%,50%{opacity:1}59.4%,100%{opacity:0}}
+@keyframes zoom{0%{transform:scale(1)}59.4%,100%{transform:scale(1.2)}}
 .hero::after{background:linear-gradient(#14121099,#14121000 20%,#14121000 38%,#141210a6 66%,#141210e0 92%)}
 .say{opacity:calc(1 - var(--z,0)*1.5)}.say h1{font-size:clamp(32px,4.2vw,64px)}.say h1,.say p,.fields{text-shadow:0 1px 18px #141210b3}
-@media(max-width:760px){.tri{transform-origin:50% 35%}.tri div:nth-child(n) img{object-position:50% 50%}.tri div:nth-child(2) img{object-position:62% 50%}}
+@media(max-width:760px){.tri{transform-origin:50% 35%}.tri div:nth-child(n) img{object-position:50% 50%}.tri div:first-child img{object-position:72% 50%}}
 @media(prefers-reduced-motion:reduce){.tri,.tri div,.tri img{animation:none;transform:none}.tri div:first-child{opacity:1}}
 </style>
 <section class="hero">
   <div class="tri">
-    <div><img fetchpriority=high src="../flat-salon-960.webp" srcset="../flat-salon-480.webp 480w,../flat-salon-960.webp 960w,../flat-salon-1440.webp 1440w" sizes="100vw" alt="Living room with a round chandelier and a landscape painting"></div>
-    <div><img loading=lazy src="../stair-salon-960.webp" srcset="../stair-salon-480.webp 480w,../stair-salon-960.webp 960w,../stair-salon-1440.webp 1440w" sizes="100vw" alt="High-ceilinged salon with a fireplace"></div>
+    <div><img fetchpriority=high src="../stair-wall-960.webp" srcset="../stair-wall-480.webp 480w,../stair-wall-960.webp 960w,../stair-wall-1440.webp 1440w" sizes="100vw" alt="Modern high-ceilinged salon with a glass chandelier"></div>
     <div><img loading=lazy src="../master-tub-960.webp" srcset="../master-tub-480.webp 480w,../master-tub-960.webp 960w,../master-tub-1440.webp 1440w" sizes="100vw" alt="Master bathroom with a tub by the window"></div>
   </div>
   <header class="top">
@@ -130,7 +129,7 @@ button.card{display:block;width:100%;padding:0;border:0;background:none;color:in
 <main id="work">
   <section class="band" id="salons" style="background:#ebe4da;color:#1e1e1e">
     <h2>Living rooms</h2>
-    <div class="cards" style="--n:3"><button class="card" type="button" data-f="lounge-front"><div><img loading=lazy src="../lounge-front-960.webp" srcset="../lounge-front-480.webp 480w,../lounge-front-960.webp 960w,../lounge-front-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="Double-height living room"></div><b>Double-height living room</b></button><button class="card" type="button" data-f="classic-lounge"><div><img loading=lazy src="../classic-lounge-960.webp" srcset="../classic-lounge-480.webp 480w,../classic-lounge-960.webp 960w,../classic-lounge-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="Neoclassical salon"></div><b>Neoclassical salon</b></button><button class="card" type="button" data-f="stair-wall"><div><img loading=lazy src="../stair-wall-960.webp" srcset="../stair-wall-480.webp 480w,../stair-wall-960.webp 960w,../stair-wall-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="Modern salon"></div><b>Modern salon</b></button></div>
+    <div class="cards" style="--n:3"><button class="card" type="button" data-f="lounge-front"><div><img loading=lazy src="../lounge-front-960.webp" srcset="../lounge-front-480.webp 480w,../lounge-front-960.webp 960w,../lounge-front-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="Double-height living room"></div><b>Double-height living room</b></button><button class="card" type="button" data-f="classic-lounge"><div><img loading=lazy src="../classic-lounge-960.webp" srcset="../classic-lounge-480.webp 480w,../classic-lounge-960.webp 960w,../classic-lounge-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="Neoclassical salon"></div><b>Neoclassical salon</b></button><button class="card" type="button" data-f="stair-salon"><div><img loading=lazy src="../stair-salon-960.webp" srcset="../stair-salon-480.webp 480w,../stair-salon-960.webp 960w,../stair-salon-1440.webp 1440w" sizes="(max-width:760px) 56vw,30vw" alt="Modern salon"></div><b>Modern salon</b></button></div>
   </section>
   <section class="band" id="bedrooms" style="background:#fff;color:#1e1e1e">
     <h2>Bedrooms</h2>
