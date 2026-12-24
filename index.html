@@ -79,11 +79,24 @@ html{scroll-padding-top:72px}
 .fields li{padding:16px 0 0}
 @media(max-width:760px){.tri{display:block}.tri div{height:100%}.tri div+div{display:none}.tri img{object-position:50% 50%}.say{display:block}.say p{margin:12px 0 24px;font-size:16px}.say .btn{width:100%}.fields{grid-template-columns:auto auto;gap:0 20px;margin-top:22px;font-size:15px}.fields li{padding-top:10px}}
 </style>
+<style>
+.tri{display:block;will-change:transform;transform:translate(var(--mx,0),var(--my,0)) scale(calc(1.02 + var(--z,0)*.4));transform-origin:50% 40%;transition:transform .45s ease-out}
+.tri div,.tri div+div{display:block;position:absolute;inset:0;height:auto;opacity:0;animation:fade 21s linear -1.5s infinite}
+.tri div:nth-child(2){animation-delay:5.5s}.tri div:nth-child(3){animation-delay:12.5s}
+.tri img{object-position:50% 42%;animation:zoom 21s linear -1.5s infinite}
+.tri div:nth-child(2) img{object-position:50% 45%;animation-delay:5.5s}.tri div:nth-child(3) img{object-position:50% 50%;animation-delay:12.5s}
+@keyframes fade{0%{opacity:0}7%,33.4%{opacity:1}40.4%,100%{opacity:0}}
+@keyframes zoom{0%{transform:scale(1)}40.4%,100%{transform:scale(1.2)}}
+.hero::after{background:linear-gradient(#14121099,#14121000 20%,#14121000 38%,#141210a6 66%,#141210e0 92%)}
+.say{opacity:calc(1 - var(--z,0)*1.5)}.say h1{font-size:clamp(32px,4.2vw,64px)}.say h1,.say p,.fields{text-shadow:0 1px 18px #141210b3}
+@media(max-width:760px){.tri{transform-origin:50% 35%}.tri div:nth-child(n) img{object-position:50% 50%}.tri div:nth-child(2) img{object-position:62% 50%}}
+@media(prefers-reduced-motion:reduce){.tri,.tri div,.tri img{animation:none;transform:none}.tri div:first-child{opacity:1}}
+</style>
 <section class="hero">
   <div class="tri">
-    <div><img fetchpriority=high src="stair-salon-960.webp" srcset="stair-salon-480.webp 480w,stair-salon-960.webp 960w,stair-salon-1440.webp 1440w" sizes="(max-width:760px) 64vw,46vw" alt="صالون عالي السقف بثريا من قطع زجاج"></div>
-    <div><img loading=lazy src="facade-detail-960.webp" srcset="facade-detail-480.webp 480w,facade-detail-960.webp 960w,facade-detail-1440.webp 1440w" sizes="(max-width:760px) 64vw,46vw" alt="واجهة حجر منقوش"></div>
-    <div><img loading=lazy src="bathroom-960.webp" srcset="bathroom-480.webp 480w,bathroom-960.webp 960w,bathroom-1440.webp 1440w" sizes="(max-width:760px) 64vw,46vw" alt="حمام رئيسي مع مغطس أمام النافذة"></div>
+    <div><img fetchpriority=high src="flat-salon-960.webp" srcset="flat-salon-480.webp 480w,flat-salon-960.webp 960w,flat-salon-1440.webp 1440w" sizes="100vw" alt="صالة معيشة بثريا دائرية ولوحة طبيعية"></div>
+    <div><img loading=lazy src="stair-salon-960.webp" srcset="stair-salon-480.webp 480w,stair-salon-960.webp 960w,stair-salon-1440.webp 1440w" sizes="100vw" alt="صالون عالي السقف مع موقد"></div>
+    <div><img loading=lazy src="master-tub-960.webp" srcset="master-tub-480.webp 480w,master-tub-960.webp 960w,master-tub-1440.webp 1440w" sizes="100vw" alt="حمام رئيسي مع مغطس أمام النافذة"></div>
   </div>
   <header class="top">
     <button id="burger" type="button" aria-label="فتح القائمة" aria-haspopup="dialog"><i></i><i></i><i></i></button>
@@ -260,6 +273,9 @@ document.querySelectorAll('.wa').forEach(a=>a.href='https://wa.me/905387736522?t
 const $=i=>document.getElementById(i),seen=new Set(),hero=document.querySelector('.hero'),io=new IntersectionObserver(l=>{l.forEach(e=>seen[e.isIntersecting?'add':'delete'](e.target));$('float').classList.toggle('on',!seen.size);$('up').classList.toggle('on',!seen.has(hero))});
 io.observe(hero);io.observe($('contact'));
 $('up').onclick=()=>scrollTo({top:0});
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const V=(k,v)=>hero.style.setProperty(k,v);let q=0;
+addEventListener('scroll',()=>{q=q||requestAnimationFrame(()=>{q=0;V('--z',Math.min(1,scrollY/hero.offsetHeight).toFixed(3))})},{passive:true});
+if(matchMedia('(hover:hover)').matches)hero.onpointermove=e=>{V('--mx',((.5-e.clientX/innerWidth)*18).toFixed(1)+'px');V('--my',((.5-e.clientY/innerHeight)*12).toFixed(1)+'px')}}
 const box=$('box'),dir=1;let L=[],at=0,x=0;
 const show=i=>{at=(i+L.length)%L.length;$('big').src=''+L[at].dataset.f+'-1440.webp';$('big').alt=$('cap').textContent=L[at].textContent};
 document.querySelectorAll('.card').forEach(b=>b.onclick=()=>{L=[...b.parentNode.children];show(L.indexOf(b));box.showModal()});
